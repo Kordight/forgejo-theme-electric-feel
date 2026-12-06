@@ -8,25 +8,34 @@ An electric, minimalist dark HUD theme engineered specifically for **Forgejo 17*
 
 ## Screenshots
 
-### Explore Repositories
-![Forgejo Explore](screenshots/explore.png)
-
-### Repository View (Pixel-Dotted Language Bar & Dolphin File Tree)
+### Repository View (Corner-Ticked Telemetry Bar, Pixel-Dotted Language Bar & README Checker Strip)
 ![Forgejo Repository](screenshots/repository.png)
 
-### Commit Diff (Pixel-Dotted Diff Stats & Dot-Matrix Hunk Headers)
+### Destructive Dialogs & Danger Zone (KSP2 Abort HUD & Diagonal Caution Hazard Bands)
+![Forgejo Abort Dialog](screenshots/dialog_abort.png)
+
+### Pull Request View (Green LAUNCH Merge Box, Dot-Matrix Comments & Pixel Resize Grip)
+![Forgejo PR Merge HUD](screenshots/pr_merge_hud.png)
+
+### Dashboard Activity Telemetry (KSP2 SAS-Green Heatmap & Activity Feed)
+![Forgejo Dashboard Telemetry](screenshots/dashboard_telemetry.png)
+
+### Commit Diff (Pixel-Dotted Diff Stats, Dot-Matrix Hunk Headers & Sticky Header)
 ![Forgejo Commit Diff](screenshots/commit_diff.png)
+
+### Explore Repositories (Dolphin Double-Frame Cards & Right-Edge Status Capsules)
+![Forgejo Explore](screenshots/explore.png)
 
 ---
 
 ## Features
 
-- **100% Forgejo 17 Coverage:** Defines all 262 dark theme CSS custom properties (including OKLCH callout tokens, `--steel-*` ramp, `<stats-bar>`, `<overflow-menu>`, `.switch`, `<details class="dropdown">`, native `<dialog>`, and `.tippy-box`).
-- **Anti-Ghosting Dark Palette:** Zero bright white surfaces — deep space-navy canvases (`#0c1019` / `#080c15`) with crisp `#5266a8` outer and `#2c3757` inner double-frames.
-- **Pixel-Dotted Code Bars:** `#language-stats` (`stats-bar .slice`), `.diff-stats-bar`, and `.activity-bar-graph` feature a `3px × 3px` pixel-matrix overlay with stepped 2px pixel corners (preserving each language's native color).
-- **KSP2 Titlebar Leaders:** Full-width `--------/` dashed leaders on `README.md`, code file viewers, and commit diff headers.
-- **Self-Hosted Fonts:** Bundled `Departure Mono` (HUD/UI, full Polish & Latin diacritics) and `JetBrains Mono` (code & diffs) — zero external CDN calls.
-- **KSP2 Syntax Highlighting:** Harmonized `.chroma` code highlighting and CI console ANSI colors.
+- **100% Forgejo 17 Coverage & WCAG AA Verified:** Defines all 263+ dark theme CSS custom properties (including OKLCH callout tokens, `--steel-*` ramp, `--color-project-column-bg`, Forgejo 17 native `.button` system, `<stats-bar>`, `<progress>`, `<overflow-menu>`, `.switch`, `<details class="dropdown">`, native `<dialog>`, and `.tippy-box`) — audited across 21 live views with zero WCAG AA contrast failures.
+- **Anti-Ghosting Dark Palette:** Zero bright white surfaces — deep space-navy canvases (`#0c1019` / `#080c15`) with crisp `#5266a8` outer and `#2c3757` inner double-frames plus bright `#78b4ff` corner ticks on key HUD panels.
+- **KSP2 Flight HUD Windows & Modals:** Native `<dialog>` and `.ui.modal` windows feature cobalt/crimson pixel badges, uppercase `--------/` dashed leaders, `= = = =` double-dashed dividers, diagonal hazard stripe bands on warnings/errors & *Danger Zone*, and 2-row pixel checkerboard bottom strips (also on `README.md`, Wiki, Releases, Profile cards, and Auth terminal).
+- **Pixel-Dotted Code & Progress Bars:** `#language-stats` (`stats-bar .slice`), storage quota bars, `.diff-stats-bar`, `.activity-bar-graph`, and native `<progress>` bars (Milestones, checklists, PR viewed files) feature stepped pixel corners and a crisp pixel-matrix overlay.
+- **Tactile Controls & Telemetry:** Custom neon-green pixel-framed checkboxes, glowing radio indicators, sharp toggle switches, custom KSP2 diagonal pixel resize grip on `<textarea>`, SAS-green *LAUNCH* PR merge buttons, `// ACTIVITY TELEMETRY` SAS-green heatmap, Kanban project board columns, and dotted-rail cobalt scrollbars.
+- **Self-Hosted Fonts & Syntax Highlighting:** Bundled `Departure Mono` (HUD/UI, full Polish & Latin diacritics) and `JetBrains Mono` (code & diffs) — zero external CDN calls — paired with harmonized `.chroma`, `.CodeMirror`, and CI Actions ANSI colors.
 
 ---
 
