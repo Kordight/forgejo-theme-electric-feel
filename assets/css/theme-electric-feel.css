@@ -2879,7 +2879,7 @@ dialog[id*="transfer"] > article > header::after,
   background-color: var(--ef-window);
   border: 1px solid var(--ef-border-outer);
   border-radius: 4px;
-  padding: 36px 8px 22px;
+  padding: 38px 14px 22px 10px;
   margin-bottom: 12px;
   overflow-x: auto;
   position: relative;
@@ -2888,7 +2888,8 @@ dialog[id*="transfer"] > article > header::after,
 
 #user-heatmap svg.vch__wrapper {
   display: block;
-  max-width: calc(100% - 4px);
+  overflow: visible !important;
+  max-width: calc(100% - 10px);
 }
 
 #user-heatmap::before {
