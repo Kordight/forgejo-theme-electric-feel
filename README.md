@@ -1,8 +1,8 @@
-# KSP2 Flight HUD — Forgejo 17 Theme
+# Electric Feel — Forgejo 17 Theme
 
-An authentic **Kerbal Space Program 2 (VAB / Flight HUD)** + **Dolphin Recessed Wireframe** dark theme engineered specifically for **Forgejo 17** (`17.0.x`).
+An electric, minimalist dark HUD theme engineered specifically for **Forgejo 17** (`17.0.x`).
 
-Designed around an **anti-ghosting deep space-navy palette** (`#060911`–`#141824`) with crisp `1px` structural double-frames, **pixel-dotted language & diff bars**, cobalt dot-matrix headers, full-width `--------/` KSP2 titlebar leaders, and self-hosted `Departure Mono` & `JetBrains Mono` typography.
+> **Design Inspiration:** Styled after the **Kerbal Space Program 2 (KSP2) VAB / Flight HUD** and an electric, minimalist dark wireframe UI — pairing an **anti-ghosting deep space-navy palette** (`#060911`–`#141824`) with crisp `1px` structural double-frames, **pixel-dotted language & diff bars**, cobalt dot-matrix headers, full-width `--------/` titlebar leaders, and self-hosted `Departure Mono` & `JetBrains Mono` typography.
 
 ---
 
