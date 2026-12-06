@@ -1,6 +1,6 @@
 /* ==========================================================================
- * Forgejo 17 Theme: KSP2 Flight HUD / VAB (theme-ksp2-hud.css)
- * Anti-Ghosting Deep Space-Navy + Dolphin Double-Frame + Pixel-Dotted Bars
+ * Forgejo 17 Theme: Electric Feel (theme-electric-feel.css)
+ * Anti-Ghosting Deep Space-Navy + Double-Frame Wireframe HUD + Pixel-Dotted Bars
  * Built specifically for Forgejo 17 DOM (stats-bar, overflow-menu, switch,
  * details.dropdown, native dialog, #repo-files-table, code-diff)
  * ========================================================================== */
@@ -50,45 +50,45 @@
   --is-dark-theme: true;
   accent-color: #5a72f2;
 
-  /* --- KSP2 Flight HUD Master Tokens --- */
-  --ksp-void:            #060911;
-  --ksp-view:            #0c1019;
-  --ksp-code:            #080c15;
-  --ksp-gutter:          #0e1320;
-  --ksp-input:           #090e1a;
-  --ksp-header:          #10141f;
-  --ksp-window:          #141824;
-  --ksp-button:          #1c2234;
-  --ksp-hover:           #16223d;
-  --ksp-track:           #101b2e;
+  /* --- Electric Feel Master Tokens --- */
+  --ef-void:            #060911;
+  --ef-view:            #0c1019;
+  --ef-code:            #080c15;
+  --ef-gutter:          #0e1320;
+  --ef-input:           #090e1a;
+  --ef-header:          #10141f;
+  --ef-window:          #141824;
+  --ef-button:          #1c2234;
+  --ef-hover:           #16223d;
+  --ef-track:           #101b2e;
 
-  --ksp-border-outer:    #5266a8;
-  --ksp-border-inner:    #2c3757;
-  --ksp-border-subtle:   #1b243b;
-  --ksp-dash:            #374469;
-  --ksp-double-dash:     #3f5594;
-  --ksp-dots:            #46588c;
-  --ksp-checker:         #3d5ba8;
-  --ksp-corner-tick:     #78b4ff;
+  --ef-border-outer:    #5266a8;
+  --ef-border-inner:    #2c3757;
+  --ef-border-subtle:   #1b243b;
+  --ef-dash:            #374469;
+  --ef-double-dash:     #3f5594;
+  --ef-dots:            #46588c;
+  --ef-checker:         #3d5ba8;
+  --ef-corner-tick:     #78b4ff;
 
-  --ksp-cobalt:          #5a72f2;
-  --ksp-cobalt-deep:     #364596;
-  --ksp-blue:            #4f8ef7;
-  --ksp-cyan:            #5ec4f2;
-  --ksp-green:           #2ce86e;
-  --ksp-green-bar:       #12e064;
-  --ksp-green-soft:      #4ee87a;
-  --ksp-yellow:          #c8d65a;
-  --ksp-amber:           #e09a4b;
-  --ksp-magenta:         #d95cc6;
-  --ksp-red:             #f05252;
-  --ksp-red-overload:    #cc1c1c;
+  --ef-cobalt:          #5a72f2;
+  --ef-cobalt-deep:     #364596;
+  --ef-blue:            #4f8ef7;
+  --ef-cyan:            #5ec4f2;
+  --ef-green:           #2ce86e;
+  --ef-green-bar:       #12e064;
+  --ef-green-soft:      #4ee87a;
+  --ef-yellow:          #c8d65a;
+  --ef-amber:           #e09a4b;
+  --ef-magenta:         #d95cc6;
+  --ef-red:             #f05252;
+  --ef-red-overload:    #cc1c1c;
 
-  --ksp-text:            #e6eefc;
-  --ksp-text-body:       #dce6f7;
-  --ksp-text-secondary:  #9cb4e8;
-  --ksp-text-muted:      #7d94bc;
-  --ksp-text-on-green:   #05130a;
+  --ef-text:            #e6eefc;
+  --ef-text-body:       #dce6f7;
+  --ef-text-secondary:  #9cb4e8;
+  --ef-text-muted:      #7d94bc;
+  --ef-text-on-green:   #05130a;
 
   /* --- Forgejo 17 Primary & Secondary Ramps --- */
   --color-primary: #5a72f2;
@@ -150,7 +150,7 @@
   --color-secondary-alpha-80: rgba(44, 55, 87, 0.84);
   --color-secondary-alpha-90: rgba(44, 55, 87, 0.94);
 
-  /* --- Navball Semantic Colors --- */
+  /* --- Electric Feel Semantic Colors --- */
   --color-red: #f05252;
   --color-orange: #e09a4b;
   --color-yellow: #c8d65a;
@@ -329,7 +329,7 @@
   --color-small-accent: #78b4ff;
   --color-active-line: #182442;
 
-  /* --- Console / CI Actions ANSI Colors (KSP2-FlightHUD.colorscheme) --- */
+  /* --- Console / CI Actions ANSI Colors --- */
   --color-console-fg: #dce6f7;
   --color-console-fg-subtle: #6b80a6;
   --color-console-bg: #060911;
@@ -389,7 +389,7 @@
   --steel-850: #10141f;
   --steel-900: #0c1019;
 
-  /* --- Unified Sharp KSP2 Geometry & Typography --- */
+  /* --- Unified Sharp Electric Feel Geometry & Typography --- */
   --border-radius: 4px;
   --border-radius-medium: 4px;
   --border-radius-large: 4px;
@@ -413,12 +413,12 @@
  * 1. Global Anti-Ghosting Space-Navy Canvas & Typography
  * ========================================================================== */
 body {
-  background-color: var(--ksp-view);
+  background-color: var(--ef-view);
   background-image:
     radial-gradient(rgba(90, 114, 242, 0.11) 1px, transparent 1px);
   background-size: 16px 16px;
   background-attachment: fixed;
-  color: var(--ksp-text-body);
+  color: var(--ef-text-body);
   font-family: var(--fonts-regular);
   font-variant-numeric: tabular-nums;
 }
@@ -434,7 +434,7 @@ pre,
 }
 
 a {
-  color: var(--ksp-corner-tick);
+  color: var(--ef-corner-tick);
 }
 
 a:hover {
@@ -442,11 +442,11 @@ a:hover {
 }
 
 /* ==========================================================================
- * 2. Top Navbar (#navbar) & Footer (KSP2 Dolphin Window Top Frame)
+ * 2. Top Navbar (#navbar) & Footer (Framed HUD Top/Bottom Trim)
  * ========================================================================== */
 #navbar {
-  background-color: var(--ksp-header);
-  border-bottom: 1px solid var(--ksp-border-outer) !important;
+  background-color: var(--ef-header);
+  border-bottom: 1px solid var(--ef-border-outer) !important;
   box-shadow: 0 2px 6px rgba(2, 5, 12, 0.28);
   position: relative;
 }
@@ -458,7 +458,7 @@ a:hover {
   right: 0;
   bottom: -3px;
   height: 1px;
-  background: repeating-linear-gradient(90deg, var(--ksp-dots) 0 1px, transparent 1px 4px);
+  background: repeating-linear-gradient(90deg, var(--ef-dots) 0 1px, transparent 1px 4px);
   pointer-events: none;
   z-index: 20;
 }
@@ -474,17 +474,17 @@ a:hover {
 #navbar a.item:focus,
 #navbar button.item:hover,
 #navbar details.dropdown > summary:is(:hover, :focus) {
-  background: var(--ksp-hover);
-  box-shadow: inset 0 0 0 1px var(--ksp-border-outer);
-  color: var(--ksp-text);
+  background: var(--ef-hover);
+  box-shadow: inset 0 0 0 1px var(--ef-border-outer);
+  color: var(--ef-text);
 }
 
 footer.page-footer {
   background-color: var(--color-footer);
-  border-top: 1px solid var(--ksp-border-outer);
+  border-top: 1px solid var(--ef-border-outer);
   position: relative;
   font-size: 11px;
-  color: var(--ksp-text-muted);
+  color: var(--ef-text-muted);
 }
 
 footer.page-footer::before {
@@ -494,20 +494,20 @@ footer.page-footer::before {
   right: 0;
   top: 2px;
   height: 1px;
-  background: repeating-linear-gradient(90deg, var(--ksp-dots) 0 1px, transparent 1px 4px);
+  background: repeating-linear-gradient(90deg, var(--ef-dots) 0 1px, transparent 1px 4px);
   pointer-events: none;
 }
 
 /* ==========================================================================
- * 3. Secondary Nav, Repo Header & Overflow Tabs (KSP2 Cobalt Dot-Matrix Vibe)
+ * 3. Secondary Nav, Repo Header & Overflow Tabs (Cobalt Dot-Matrix Header)
  * ========================================================================== */
 .secondary-nav {
-  background-color: var(--ksp-header) !important;
+  background-color: var(--ef-header) !important;
   background-image:
     linear-gradient(180deg, rgba(54, 69, 150, 0.16) 0%, rgba(16, 20, 31, 0) 65%),
     radial-gradient(rgba(90, 114, 242, 0.18) 1px, transparent 1px) !important;
   background-size: 100% 100%, 4px 4px !important;
-  border-bottom: 1px solid var(--ksp-border-inner);
+  border-bottom: 1px solid var(--ef-border-inner);
 }
 
 .repo-header .flex-item-title {
@@ -516,51 +516,51 @@ footer.page-footer::before {
 }
 
 .repo-header .flex-item-title a {
-  color: var(--ksp-text-secondary);
+  color: var(--ef-text-secondary);
 }
 
 .repo-header .flex-item-title a.tw-font-semibold {
-  color: var(--ksp-text);
+  color: var(--ef-text);
 }
 
 .repo-header .flex-item-leading .svg {
-  color: var(--ksp-cobalt);
+  color: var(--ef-cobalt);
 }
 
 overflow-menu {
-  border-bottom: 1px solid var(--ksp-border-outer) !important;
+  border-bottom: 1px solid var(--ef-border-outer) !important;
 }
 
 overflow-menu .overflow-menu-items .item {
   text-transform: uppercase;
   font-size: 12px;
   letter-spacing: 0.04em;
-  color: var(--ksp-text-secondary) !important;
+  color: var(--ef-text-secondary) !important;
   border-radius: 2px 2px 0 0 !important;
   transition: background-color 140ms ease, color 140ms ease;
 }
 
 overflow-menu .overflow-menu-items .item:hover {
   background-color: rgba(24, 36, 66, 0.7) !important;
-  color: var(--ksp-text) !important;
+  color: var(--ef-text) !important;
 }
 
 overflow-menu .overflow-menu-items .active.item,
 .ui.secondary.pointing.menu .active.item,
 .ui.tabular.menu .active.item {
   background-color: rgba(90, 114, 242, 0.14) !important;
-  border-bottom: 2px solid var(--ksp-corner-tick) !important;
-  color: var(--ksp-text) !important;
+  border-bottom: 2px solid var(--ef-corner-tick) !important;
+  color: var(--ef-text) !important;
   box-shadow: inset 0 1px 0 rgba(120, 180, 255, 0.25);
 }
 
 /* ==========================================================================
- * 4. Repository Summary & PIXEL-DOTTED Language Stats Bar ("Paski z kodem")
- *    Directly inspired by KSP2 G-FORCE meter & Vessel Resources HUD!
+ * 4. Repository Summary & Pixel-Dotted Language / Progress Bars
+ *    Recessed stepped-pixel track with 3x3 pixel-matrix overlay
  * ========================================================================== */
 .repository .repository-summary {
-  background: var(--ksp-window) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  background: var(--ef-window) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-radius: 4px !important;
   box-shadow: 0 2px 6px rgba(2, 5, 12, 0.24) !important;
   overflow: hidden;
@@ -574,44 +574,44 @@ overflow-menu .overflow-menu-items .active.item,
   pointer-events: none;
   z-index: 4;
   background:
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)) 4px 0 / 8px 1px no-repeat,
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)) 0 4px / 1px 8px no-repeat,
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)) calc(100% - 4px) 0 / 8px 1px no-repeat,
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)) 100% 4px / 1px 8px no-repeat,
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)) 4px 100% / 8px 1px no-repeat,
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)) 0 calc(100% - 4px) / 1px 8px no-repeat,
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)) calc(100% - 4px) 100% / 8px 1px no-repeat,
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)) 100% calc(100% - 4px) / 1px 8px no-repeat;
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)) 4px 0 / 8px 1px no-repeat,
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)) 0 4px / 1px 8px no-repeat,
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)) calc(100% - 4px) 0 / 8px 1px no-repeat,
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)) 100% 4px / 1px 8px no-repeat,
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)) 4px 100% / 8px 1px no-repeat,
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)) 0 calc(100% - 4px) / 1px 8px no-repeat,
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)) calc(100% - 4px) 100% / 8px 1px no-repeat,
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)) 100% calc(100% - 4px) / 1px 8px no-repeat;
 }
 
 .repository .repository-summary .repository-menu {
-  background: var(--ksp-window) !important;
+  background: var(--ef-window) !important;
   border: 0 !important;
-  border-bottom: 1px dotted var(--ksp-dots) !important;
+  border-bottom: 1px dotted var(--ef-dots) !important;
   padding: 10px 14px !important;
 }
 
 .repository .repository-summary .repository-menu .item {
   font-size: 12px;
-  color: var(--ksp-text-secondary);
+  color: var(--ef-text-secondary);
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
 
-/* Engineer's Report Assembly Statistics warm-amber numbers */
+/* Repository telemetry summary warm-amber counters */
 .repository .repository-summary .repository-menu .item b {
-  color: var(--ksp-amber) !important;
+  color: var(--ef-amber) !important;
   font-weight: 700;
   margin-right: 2px;
 }
 
 .repository .repository-summary .repository-menu .item .svg {
-  color: var(--ksp-blue);
+  color: var(--ef-blue);
 }
 
 /* Language Stats Container & Recessed LCD Well */
 details.stats#language-stats {
-  background: var(--ksp-void) !important;
+  background: var(--ef-void) !important;
   border: 0 !important;
   padding: 6px 10px !important;
 }
@@ -621,15 +621,15 @@ details.stats#language-stats > summary {
   cursor: pointer;
 }
 
-/* Recessed KSP2 Stepped-Pixel Bar Track (Language Stats + Quota Overview) */
+/* Recessed Stepped-Pixel Bar Track (Language Stats + Quota Overview) */
 #language-stats stats-bar,
 .size-overview .stats stats-bar {
   display: flex !important;
   height: var(--stats-bar-height) !important;
   gap: 3px !important;
   padding: 2px !important;
-  background: var(--ksp-track) !important;
-  border: 1px solid var(--ksp-border-inner) !important;
+  background: var(--ef-track) !important;
+  border: 1px solid var(--ef-border-inner) !important;
   border-radius: 2px !important;
   overflow: hidden !important;
   box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.55);
@@ -670,13 +670,13 @@ details.stats#language-stats > summary {
   filter: saturate(1.22) brightness(1.06);
 }
 
-/* Global Native <progress> — KSP2 SYS-RESOURCES Neon-Green Stepped-Pixel Bar */
+/* Global Native <progress> — Neon-Green Stepped-Pixel Resource Bar */
 progress {
   appearance: none;
   -webkit-appearance: none;
   height: 14px !important;
-  background-color: var(--ksp-track) !important;
-  border: 1px solid var(--ksp-border-inner) !important;
+  background-color: var(--ef-track) !important;
+  border: 1px solid var(--ef-border-inner) !important;
   border-radius: 2px !important;
   overflow: hidden;
   box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.55);
@@ -691,7 +691,7 @@ progress {
 }
 
 progress::-webkit-progress-bar {
-  background-color: var(--ksp-track);
+  background-color: var(--ef-track);
   background-image: repeating-linear-gradient(
     90deg,
     rgba(18, 224, 100, 0.08) 0 1px,
@@ -700,7 +700,7 @@ progress::-webkit-progress-bar {
 }
 
 progress::-webkit-progress-value {
-  background-color: var(--ksp-green-bar);
+  background-color: var(--ef-green-bar);
   background-image:
     linear-gradient(to bottom, rgba(109, 248, 166, 0.55) 0 1px, transparent 1px calc(100% - 1px), rgba(10, 164, 71, 0.72) calc(100% - 1px)),
     repeating-linear-gradient(90deg, rgba(6, 9, 17, 0.28) 0 1px, transparent 1px 4px),
@@ -708,7 +708,7 @@ progress::-webkit-progress-value {
 }
 
 progress::-moz-progress-bar {
-  background-color: var(--ksp-green-bar);
+  background-color: var(--ef-green-bar);
   background-image:
     linear-gradient(to bottom, rgba(109, 248, 166, 0.55) 0 1px, transparent 1px calc(100% - 1px), rgba(10, 164, 71, 0.72) calc(100% - 1px)),
     repeating-linear-gradient(90deg, rgba(6, 9, 17, 0.28) 0 1px, transparent 1px 4px),
@@ -717,20 +717,20 @@ progress::-moz-progress-bar {
 
 /* Language Breakdown Legend (Expanded Details) */
 #language-stats ul {
-  background: var(--ksp-view) !important;
-  border-top: 1px dotted var(--ksp-dots) !important;
+  background: var(--ef-view) !important;
+  border-top: 1px dotted var(--ef-dots) !important;
   margin-top: 6px !important;
   padding: 8px 6px 4px !important;
 }
 
 #language-stats ul li {
   font-size: 11.5px;
-  color: var(--ksp-amber);
+  color: var(--ef-amber);
   letter-spacing: 0.03em;
 }
 
 #language-stats ul li span {
-  color: var(--ksp-text);
+  color: var(--ef-text);
   font-weight: 700;
 }
 
@@ -751,8 +751,8 @@ progress::-moz-progress-bar {
 .breadcrumb.repo-path {
   display: inline-flex;
   align-items: center;
-  background-color: var(--ksp-header);
-  border: 1px solid var(--ksp-border-inner);
+  background-color: var(--ef-header);
+  border: 1px solid var(--ef-border-inner);
   border-radius: 2px;
   padding: 3px 9px;
   font-size: 12.5px;
@@ -760,22 +760,22 @@ progress::-moz-progress-bar {
 }
 
 .breadcrumb.repo-path .breadcrumb-divider {
-  color: var(--ksp-cobalt);
+  color: var(--ef-cobalt);
   font-weight: 700;
   margin-inline: 5px;
 }
 
 .breadcrumb.repo-path .active.section {
-  color: var(--ksp-text);
+  color: var(--ef-text);
   font-weight: 700;
 }
 
 .repo-topics .repo-topic.ui.label,
 a.repo-topic.ui.label {
   background-color: #101626 !important;
-  border: 1px solid var(--ksp-border-inner) !important;
+  border: 1px solid var(--ef-border-inner) !important;
   border-radius: 2px !important;
-  color: var(--ksp-text-secondary) !important;
+  color: var(--ef-text-secondary) !important;
   font-size: 11px !important;
   letter-spacing: 0.03em;
   transition: border-color 130ms ease, background-color 130ms ease, color 130ms ease;
@@ -783,9 +783,9 @@ a.repo-topic.ui.label {
 
 .repo-topics .repo-topic.ui.label:hover,
 a.repo-topic.ui.label:hover {
-  background-color: var(--ksp-hover) !important;
-  border-color: var(--ksp-corner-tick) !important;
-  color: var(--ksp-text) !important;
+  background-color: var(--ef-hover) !important;
+  border-color: var(--ef-corner-tick) !important;
+  color: var(--ef-text) !important;
 }
 
 .repo-button-row {
@@ -794,43 +794,43 @@ a.repo-topic.ui.label:hover {
 }
 
 .clone-panel.ui.action.input {
-  border: 1px solid var(--ksp-border-outer);
+  border: 1px solid var(--ef-border-outer);
   border-radius: 4px;
   overflow: hidden;
-  background: var(--ksp-input);
+  background: var(--ef-input);
 }
 
 .clone-panel.ui.action.input > .ui.button,
 .clone-panel.ui.action.input > .ui.dropdown.button {
   border: 0 !important;
   border-radius: 0 !important;
-  border-right: 1px solid var(--ksp-border-inner) !important;
+  border-right: 1px solid var(--ef-border-inner) !important;
 }
 
 .clone-panel.ui.action.input > .ui.button:last-child,
 .clone-panel.ui.action.input > .ui.dropdown.button:last-child {
   border-right: 0 !important;
-  border-left: 1px solid var(--ksp-border-inner) !important;
+  border-left: 1px solid var(--ef-border-inner) !important;
 }
 
 .clone-panel #repo-clone-url {
-  background: var(--ksp-input) !important;
-  color: var(--ksp-cyan) !important;
+  background: var(--ef-input) !important;
+  color: var(--ef-cyan) !important;
   border: 0 !important;
   font-size: 12px;
 }
 
-/* Seamless Dolphin frame join between .code-search bar and #repo-files-table */
+/* Seamless double-frame join between .code-search bar and #repo-files-table */
 .code-search {
-  background-color: var(--ksp-window) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
-  border-bottom: 1px dotted var(--ksp-dots) !important;
+  background-color: var(--ef-window) !important;
+  border: 1px solid var(--ef-border-outer) !important;
+  border-bottom: 1px dotted var(--ef-dots) !important;
   border-radius: 4px 4px 0 0 !important;
 }
 
 #repo-files-table {
-  background-color: var(--ksp-view) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  background-color: var(--ef-view) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-radius: 4px !important;
   box-shadow: 0 2px 6px rgba(2, 5, 12, 0.26) !important;
   border-collapse: separate !important;
@@ -843,53 +843,53 @@ a.repo-topic.ui.label:hover {
   border-radius: 0 0 4px 4px !important;
 }
 
-/* Latest Commit Bar & File Commit Box — KSP2 Cobalt Dot-Matrix Banner Strip */
+/* Latest Commit Bar & File Commit Box — Cobalt Dot-Matrix Banner Strip */
 #repo-files-table tbody > tr.commit-list td,
 #repo-files-table .repo-files-table-latest-commit-cell,
 #repo-file-commit-box.ui.segment {
-  background-color: var(--ksp-window) !important;
+  background-color: var(--ef-window) !important;
   background-image:
     linear-gradient(90deg, rgba(54, 69, 150, 0.24) 0%, rgba(20, 24, 36, 0.05) 55%),
     radial-gradient(rgba(90, 114, 242, 0.24) 1px, transparent 1px) !important;
   background-size: 100% 100%, 4px 4px !important;
-  border-bottom: 1px dotted var(--ksp-dots) !important;
+  border-bottom: 1px dotted var(--ef-dots) !important;
   padding: 9px 12px !important;
 }
 
-/* File Tree Rows — Modeled Directly on KDE Dolphin KSP2 Window */
+/* File Tree Rows — Crisp Recessed Wireframe Table */
 #repo-files-table tr.entry {
-  background-color: var(--ksp-view) !important;
+  background-color: var(--ef-view) !important;
   transition: background-color 110ms ease, box-shadow 110ms ease;
 }
 
 #repo-files-table tr.entry td {
-  border-top: 1px solid var(--ksp-border-subtle) !important;
+  border-top: 1px solid var(--ef-border-subtle) !important;
   padding: 7px 12px !important;
   font-size: 12.5px;
 }
 
 #repo-files-table tr.entry:hover {
-  background-color: var(--ksp-hover) !important;
-  box-shadow: inset 0 1px 0 var(--ksp-border-outer), inset 0 -1px 0 var(--ksp-border-outer);
+  background-color: var(--ef-hover) !important;
+  box-shadow: inset 0 1px 0 var(--ef-border-outer), inset 0 -1px 0 var(--ef-border-outer);
 }
 
 #repo-files-table tr.entry:hover td.name a {
-  color: var(--ksp-text) !important;
+  color: var(--ef-text) !important;
 }
 
 #repo-files-table tbody .svg.octicon-file-directory-fill,
 #repo-files-table tbody .svg.octicon-file-submodule {
-  color: var(--ksp-blue) !important;
+  color: var(--ef-blue) !important;
   filter: drop-shadow(0 0 3px rgba(79, 142, 247, 0.35));
 }
 
 #repo-files-table tbody .svg.octicon-file {
-  color: var(--ksp-text-muted) !important;
+  color: var(--ef-text-muted) !important;
 }
 
 #repo-files-table td.age,
 #repo-files-table td.age relative-time {
-  color: var(--ksp-text-muted) !important;
+  color: var(--ef-text-muted) !important;
   font-size: 11.5px;
 }
 
@@ -897,10 +897,10 @@ a.repo-topic.ui.label:hover {
 .sha.label,
 a.sha.label,
 a.primary.sha.label {
-  background: var(--ksp-input) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  background: var(--ef-input) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-radius: 2px !important;
-  color: var(--ksp-cyan) !important;
+  color: var(--ef-cyan) !important;
   font-family: var(--fonts-monospace) !important;
   font-size: 11px !important;
   letter-spacing: 0.03em;
@@ -908,9 +908,9 @@ a.primary.sha.label {
 
 a.sha.label:hover,
 a.primary.sha.label:hover {
-  background: var(--ksp-hover) !important;
-  border-color: var(--ksp-corner-tick) !important;
-  color: var(--ksp-text) !important;
+  background: var(--ef-hover) !important;
+  border-color: var(--ef-corner-tick) !important;
+  color: var(--ef-text) !important;
 }
 
 /* ==========================================================================
@@ -919,18 +919,18 @@ a.primary.sha.label:hover {
 .ui.top.attached.header:not(.comment-header, .commit-status-header, .segment),
 h4.file-header.ui.top.attached.header,
 .diff-file-box .diff-file-header {
-  background-color: var(--ksp-window) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  background-color: var(--ef-window) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-bottom: 0 !important;
   border-radius: 4px 4px 0 0 !important;
-  color: var(--ksp-text) !important;
+  color: var(--ef-text) !important;
   letter-spacing: 0.04em;
   padding-bottom: 13px !important;
   box-shadow: inset 0 1px 0 rgba(120, 180, 255, 0.12);
-  /* Signature KSP2 SYS-RESOURCES double-dashed = = = = = = divider along bottom */
+  /* Signature double-dashed = = = = = = divider along header bottom */
   background-image:
-    repeating-linear-gradient(90deg, var(--ksp-double-dash) 0 4px, transparent 4px 6px),
-    repeating-linear-gradient(90deg, var(--ksp-double-dash) 0 4px, transparent 4px 6px);
+    repeating-linear-gradient(90deg, var(--ef-double-dash) 0 4px, transparent 4px 6px),
+    repeating-linear-gradient(90deg, var(--ef-double-dash) 0 4px, transparent 4px 6px);
   background-size: calc(100% - 12px) 1px, calc(100% - 12px) 1px;
   background-position: 6px calc(100% - 5px), 6px calc(100% - 3px);
   background-repeat: no-repeat;
@@ -953,7 +953,7 @@ h4.ui.top.attached.header:not(.file-header, .diff-file-header, .comment-header, 
 
 h4.ui.top.attached.header:not(.file-header, .diff-file-header, .comment-header, .commit-status-header, .center)::before {
   content: "//";
-  color: var(--ksp-cobalt);
+  color: var(--ef-cobalt);
   font-weight: 700;
   letter-spacing: -0.05em;
   flex: 0 0 auto;
@@ -968,10 +968,10 @@ h4.ui.top.attached.header:not(.file-header, .diff-file-header, .comment-header, 
   font-size: 11px;
   font-weight: 700;
   line-height: 1;
-  color: var(--ksp-corner-tick);
+  color: var(--ef-corner-tick);
   background: repeating-linear-gradient(
     90deg,
-    var(--ksp-dash) 0 4px,
+    var(--ef-dash) 0 4px,
     transparent 4px 8px
   ) left center / calc(100% - 14px) 1px no-repeat;
 }
@@ -989,8 +989,8 @@ h4.ui.top.attached.header:not(.file-header, .diff-file-header):has(> .ui.right):
   font-weight: 700 !important;
   background-image:
     radial-gradient(rgba(90, 114, 242, 0.22) 1px, transparent 1px),
-    repeating-linear-gradient(90deg, var(--ksp-double-dash) 0 4px, transparent 4px 6px),
-    repeating-linear-gradient(90deg, var(--ksp-double-dash) 0 4px, transparent 4px 6px);
+    repeating-linear-gradient(90deg, var(--ef-double-dash) 0 4px, transparent 4px 6px),
+    repeating-linear-gradient(90deg, var(--ef-double-dash) 0 4px, transparent 4px 6px);
   background-size: 4px 4px, calc(100% - 12px) 1px, calc(100% - 12px) 1px;
   background-position: 0 0, 6px calc(100% - 5px), 6px calc(100% - 3px);
   background-repeat: repeat, no-repeat, no-repeat;
@@ -998,20 +998,20 @@ h4.ui.top.attached.header:not(.file-header, .diff-file-header):has(> .ui.right):
 
 .ui.top.attached.header.center::before {
   content: "// ";
-  color: var(--ksp-cobalt);
+  color: var(--ef-cobalt);
 }
 
 .ui.top.attached.header.center::after {
   content: " --/";
-  color: var(--ksp-corner-tick);
+  color: var(--ef-corner-tick);
   font-size: 11px;
 }
 
-/* DANGER ZONE & Error / Warning Headers (Trip Planner Abort Hazard Framing!) */
+/* DANGER ZONE & Error / Warning Headers (Diagonal Caution/Abort Hazard Framing) */
 .ui.top.attached.error.header,
 h4.ui.top.attached.error.header {
   background-color: #210c14 !important;
-  border: 1px solid var(--ksp-red) !important;
+  border: 1px solid var(--ef-red) !important;
   border-bottom: 0 !important;
   color: #ff9c9c !important;
   padding-top: 15px !important;
@@ -1026,11 +1026,11 @@ h4.ui.top.attached.error.header {
 }
 
 h4.ui.top.attached.error.header::before {
-  color: var(--ksp-red) !important;
+  color: var(--ef-red) !important;
 }
 
 h4.ui.top.attached.error.header::after {
-  color: var(--ksp-red) !important;
+  color: var(--ef-red) !important;
   background: repeating-linear-gradient(
     90deg,
     rgba(240, 82, 82, 0.48) 0 4px,
@@ -1041,9 +1041,9 @@ h4.ui.top.attached.error.header::after {
 .ui.top.attached.warning.header,
 h4.ui.top.attached.warning.header {
   background-color: #1e1d0d !important;
-  border: 1px solid var(--ksp-yellow) !important;
+  border: 1px solid var(--ef-yellow) !important;
   border-bottom: 0 !important;
-  color: var(--ksp-yellow) !important;
+  color: var(--ef-yellow) !important;
   background-image:
     repeating-linear-gradient(-45deg, rgba(200, 214, 90, 0.36) 0 7px, rgba(16, 16, 10, 0.92) 7px 14px),
     repeating-linear-gradient(90deg, rgba(200, 214, 90, 0.45) 0 4px, transparent 4px 6px),
@@ -1053,7 +1053,7 @@ h4.ui.top.attached.warning.header {
   background-repeat: no-repeat !important;
 }
 
-/* KSP2 Full-Width Dashed Titlebar Leader ending with / (README, File View & Diff Headers) */
+/* Full-Width Dashed Titlebar Leader ending with / (README, File View & Diff Headers) */
 .file-header .file-header-left,
 .diff-file-header .diff-file-name {
   display: flex !important;
@@ -1074,10 +1074,10 @@ h4.ui.top.attached.warning.header {
   font-size: 11px;
   font-weight: 700;
   line-height: 1;
-  color: var(--ksp-corner-tick);
+  color: var(--ef-corner-tick);
   background: repeating-linear-gradient(
     90deg,
-    var(--ksp-dash) 0 4px,
+    var(--ef-dash) 0 4px,
     transparent 4px 8px
   ) left center / calc(100% - 14px) 1px no-repeat;
 }
@@ -1088,7 +1088,7 @@ h4.ui.top.attached.warning.header {
 }
 
 .file-header .file-info-entry {
-  color: var(--ksp-amber);
+  color: var(--ef-amber);
   font-size: 11.5px;
 }
 
@@ -1097,16 +1097,16 @@ h4.ui.top.attached.warning.header {
 .ui.segments,
 .ui.card,
 .ui.cards > .card {
-  background-color: var(--ksp-window) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  background-color: var(--ef-window) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-radius: 4px !important;
   box-shadow: 0 2px 6px rgba(2, 5, 12, 0.24) !important;
 }
 
 .ui.segments > .segment {
-  background-color: var(--ksp-view) !important;
+  background-color: var(--ef-view) !important;
   border: 0 !important;
-  border-top: 1px dotted var(--ksp-dots) !important;
+  border-top: 1px dotted var(--ef-dots) !important;
   border-radius: 0 !important;
   box-shadow: none !important;
 }
@@ -1125,11 +1125,11 @@ h4.ui.top.attached.warning.header {
   box-shadow: none !important;
 }
 
-/* Attached Segments — Seamless Dolphin Double-Frame Join with Top Header */
+/* Attached Segments — Seamless Double-Frame Join with Top Header */
 .ui.attached.segment:not(.comment-body, .reactions),
 .ui.bottom.attached.table.segment {
-  background-color: var(--ksp-view) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  background-color: var(--ef-view) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-radius: 0 0 4px 4px !important;
   box-shadow: 0 2px 6px rgba(2, 5, 12, 0.24) !important;
 }
@@ -1143,14 +1143,14 @@ h4.ui.top.attached.warning.header {
 
 .ui.top.attached.segment {
   border-radius: 4px 4px 0 0 !important;
-  background-color: var(--ksp-window) !important;
+  background-color: var(--ef-window) !important;
 }
 
 /* Danger Zone & Warning Attached Segments */
 .ui.attached.error.segment,
 .ui.attached.error.danger.segment {
   background-color: #10090e !important;
-  border: 1px solid var(--ksp-red) !important;
+  border: 1px solid var(--ef-red) !important;
   border-top: 0 !important;
   border-radius: 0 0 4px 4px !important;
   padding-bottom: 18px !important;
@@ -1175,7 +1175,7 @@ h4.ui.top.attached.warning.header {
 }
 
 .ui.attached.warning.segment {
-  border-color: var(--ksp-yellow) !important;
+  border-color: var(--ef-yellow) !important;
   background-color: #13130b !important;
 }
 
@@ -1183,15 +1183,15 @@ h4.ui.top.attached.warning.header {
 .file-view.code-view,
 .file-body.file-code,
 .diff-file-body {
-  background-color: var(--ksp-code) !important;
+  background-color: var(--ef-code) !important;
 }
 
 .lines-num,
 .lines-num-old,
 .lines-num-new {
-  background-color: var(--ksp-gutter) !important;
+  background-color: var(--ef-gutter) !important;
   color: #7288b0 !important;
-  border-right: 1px dotted var(--ksp-border-inner) !important;
+  border-right: 1px dotted var(--ef-border-inner) !important;
 }
 
 .file-view.code-view tr:hover td.lines-code,
@@ -1199,14 +1199,14 @@ h4.ui.top.attached.warning.header {
   background-color: rgba(24, 36, 66, 0.45) !important;
 }
 
-/* Markdown / README Formatting + Signature KSP2 Bottom Pixel Checker Decoration */
+/* Markdown / README Formatting + Bottom 2-Row Pixel Checker Decoration */
 .file-view.markup,
 #readme_profile.markup {
-  background-color: var(--ksp-view) !important;
-  color: var(--ksp-text-body) !important;
+  background-color: var(--ef-view) !important;
+  color: var(--ef-text-body) !important;
 }
 
-/* KSP2 SYS-RESOURCES 2-Row Cobalt Pixel Checkerboard Strip at Bottom of README & Profile README */
+/* 2-Row Cobalt Pixel Checkerboard Strip at Bottom of README & Profile README */
 #readme .file-view.markup,
 #readme_profile {
   position: relative;
@@ -1221,7 +1221,7 @@ h4.ui.top.attached.warning.header {
   right: 12px;
   bottom: 16px;
   height: 1px;
-  background: repeating-linear-gradient(90deg, var(--ksp-dots) 0 1px, transparent 1px 4px);
+  background: repeating-linear-gradient(90deg, var(--ef-dots) 0 1px, transparent 1px 4px);
   pointer-events: none;
   z-index: 2;
 }
@@ -1235,8 +1235,8 @@ h4.ui.top.attached.warning.header {
   bottom: 7px;
   height: 4px;
   background-image:
-    repeating-linear-gradient(90deg, var(--ksp-checker) 0 2px, transparent 2px 4px),
-    repeating-linear-gradient(90deg, transparent 0 2px, var(--ksp-checker) 2px 4px);
+    repeating-linear-gradient(90deg, var(--ef-checker) 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(90deg, transparent 0 2px, var(--ef-checker) 2px 4px);
   background-size: 100% 2px, 100% 2px;
   background-position: 0 0, 0 2px;
   background-repeat: no-repeat;
@@ -1247,14 +1247,14 @@ h4.ui.top.attached.warning.header {
 .markup h1,
 .markup h2,
 .markup h3 {
-  color: var(--ksp-text) !important;
-  border-bottom: 1px dotted var(--ksp-dots) !important;
+  color: var(--ef-text) !important;
+  border-bottom: 1px dotted var(--ef-dots) !important;
   letter-spacing: 0.02em;
 }
 
 .markup h2::before {
   content: "// ";
-  color: var(--ksp-cobalt);
+  color: var(--ef-cobalt);
   font-weight: 700;
 }
 
@@ -1263,24 +1263,24 @@ h4.ui.top.attached.warning.header {
   border: 0 !important;
   background-color: transparent !important;
   background-image:
-    repeating-linear-gradient(90deg, var(--ksp-double-dash) 0 4px, transparent 4px 6px),
-    repeating-linear-gradient(90deg, var(--ksp-double-dash) 0 4px, transparent 4px 6px) !important;
+    repeating-linear-gradient(90deg, var(--ef-double-dash) 0 4px, transparent 4px 6px),
+    repeating-linear-gradient(90deg, var(--ef-double-dash) 0 4px, transparent 4px 6px) !important;
   background-size: 100% 1px, 100% 1px !important;
   background-position: 0 0, 0 2px !important;
   background-repeat: no-repeat !important;
 }
 
 .markup pre {
-  background-color: var(--ksp-code) !important;
-  border: 1px solid var(--ksp-border-inner) !important;
+  background-color: var(--ef-code) !important;
+  border: 1px solid var(--ef-border-inner) !important;
   border-radius: 2px !important;
 }
 
 .markup code {
   background-color: #141e33 !important;
-  border: 1px solid var(--ksp-border-subtle);
+  border: 1px solid var(--ef-border-subtle);
   border-radius: 2px !important;
-  color: var(--ksp-cyan);
+  color: var(--ef-cyan);
 }
 
 .markup pre code {
@@ -1290,39 +1290,39 @@ h4.ui.top.attached.warning.header {
 }
 
 .markup kbd {
-  background: var(--ksp-button) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  background: var(--ef-button) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-radius: 2px !important;
-  box-shadow: inset 0 -1px 0 var(--ksp-border-inner) !important;
-  color: var(--ksp-text) !important;
+  box-shadow: inset 0 -1px 0 var(--ef-border-inner) !important;
+  color: var(--ef-text) !important;
 }
 
 .markup .code-copy {
-  background-color: var(--ksp-window) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  background-color: var(--ef-window) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-radius: 2px !important;
-  color: var(--ksp-text-secondary) !important;
+  color: var(--ef-text-secondary) !important;
   transition: border-color 120ms ease, background-color 120ms ease, color 120ms ease;
 }
 
 .markup .code-copy:hover {
-  background-color: var(--ksp-hover) !important;
-  border-color: var(--ksp-corner-tick) !important;
-  color: var(--ksp-text) !important;
+  background-color: var(--ef-hover) !important;
+  border-color: var(--ef-corner-tick) !important;
+  color: var(--ef-text) !important;
 }
 
 /* Standard Blockquotes (Preserving Forgejo Attention Callout Semantic Colors!) */
 .markup blockquote:not(.attention-header) {
   background: rgba(90, 114, 242, 0.08);
-  border-inline-start: 3px solid var(--ksp-cobalt);
+  border-inline-start: 3px solid var(--ef-cobalt);
   border-radius: 0 2px 2px 0;
-  color: var(--ksp-text-secondary);
+  color: var(--ef-text-secondary);
 }
 
 /* Forgejo 17 Markdown Attention Callouts ([!NOTE], [!TIP], [!IMPORTANT], [!WARNING], [!CAUTION]) */
 .markup blockquote.attention-header {
   background-color: #0a101e !important;
-  border: 1px solid var(--ksp-border-inner) !important;
+  border: 1px solid var(--ef-border-inner) !important;
   border-inline-start: 3px solid var(--attention-color) !important;
   border-radius: 2px !important;
   padding: 10px 14px !important;
@@ -1347,25 +1347,25 @@ h4.ui.top.attached.warning.header {
 }
 
 .markup blockquote.attention-header.attention-note {
-  --attention-color: var(--ksp-blue);
+  --attention-color: var(--ef-blue);
   background-color: rgba(79, 142, 247, 0.08) !important;
   border-color: rgba(79, 142, 247, 0.35) !important;
 }
 
 .markup blockquote.attention-header.attention-tip {
-  --attention-color: var(--ksp-green);
+  --attention-color: var(--ef-green);
   background-color: rgba(44, 232, 110, 0.08) !important;
   border-color: rgba(44, 232, 110, 0.35) !important;
 }
 
 .markup blockquote.attention-header.attention-important {
-  --attention-color: var(--ksp-magenta);
+  --attention-color: var(--ef-magenta);
   background-color: rgba(217, 92, 198, 0.09) !important;
   border-color: rgba(217, 92, 198, 0.35) !important;
 }
 
 .markup blockquote.attention-header.attention-warning {
-  --attention-color: var(--ksp-yellow);
+  --attention-color: var(--ef-yellow);
   background-color: rgba(200, 214, 90, 0.09) !important;
   border-color: rgba(200, 214, 90, 0.42) !important;
   padding-top: 14px !important;
@@ -1376,7 +1376,7 @@ h4.ui.top.attached.warning.header {
 }
 
 .markup blockquote.attention-header.attention-caution {
-  --attention-color: var(--ksp-red);
+  --attention-color: var(--ef-red);
   background-color: rgba(240, 82, 82, 0.10) !important;
   border-color: rgba(240, 82, 82, 0.45) !important;
   padding-top: 14px !important;
@@ -1386,33 +1386,33 @@ h4.ui.top.attached.warning.header {
   background-repeat: no-repeat !important;
 }
 
-/* Markdown Tables — KSP2 Cobalt Dot-Matrix Header + Crisp Grid */
+/* Markdown Tables — Cobalt Dot-Matrix Header + Crisp Grid */
 .markup table {
   border-collapse: separate !important;
   border-spacing: 0 !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-radius: 4px;
   overflow: hidden;
-  background-color: var(--ksp-code) !important;
+  background-color: var(--ef-code) !important;
 }
 
 .markup table th {
-  background-color: var(--ksp-window) !important;
+  background-color: var(--ef-window) !important;
   background-image: radial-gradient(rgba(90, 114, 242, 0.22) 1px, transparent 1px) !important;
   background-size: 4px 4px !important;
-  color: var(--ksp-text) !important;
+  color: var(--ef-text) !important;
   text-transform: uppercase;
   font-size: 11.5px;
   letter-spacing: 0.05em;
   border: 0 !important;
-  border-bottom: 1px dotted var(--ksp-dots) !important;
-  border-right: 1px solid var(--ksp-border-inner) !important;
+  border-bottom: 1px dotted var(--ef-dots) !important;
+  border-right: 1px solid var(--ef-border-inner) !important;
 }
 
 .markup table td {
   border: 0 !important;
-  border-top: 1px solid var(--ksp-border-subtle) !important;
-  border-right: 1px solid var(--ksp-border-subtle) !important;
+  border-top: 1px solid var(--ef-border-subtle) !important;
+  border-right: 1px solid var(--ef-border-subtle) !important;
 }
 
 .markup table tr th:last-child,
@@ -1429,23 +1429,23 @@ h4.ui.top.attached.warning.header {
  * ========================================================================== */
 .diff-detail-box {
   background: rgba(12, 16, 25, 0.96) !important;
-  border-bottom: 1px dotted var(--ksp-dots);
+  border-bottom: 1px dotted var(--ef-dots);
 }
 
-.diff-detail-stats strong:nth-of-type(1) { color: var(--ksp-yellow); }
-.diff-detail-stats strong:nth-of-type(2) { color: var(--ksp-green); }
-.diff-detail-stats strong:nth-of-type(3) { color: var(--ksp-red); }
+.diff-detail-stats strong:nth-of-type(1) { color: var(--ef-yellow); }
+.diff-detail-stats strong:nth-of-type(2) { color: var(--ef-green); }
+.diff-detail-stats strong:nth-of-type(3) { color: var(--ef-red); }
 
-/* Pixel-Dotted Diff Stats Bar (Matching G-FORCE Green/Red Pixel Matrix!) */
+/* Pixel-Dotted Diff Stats Bar (Green/Red Stepped Pixel Matrix) */
 .diff-stats-bar {
   display: inline-block;
   height: 12px !important;
   width: 52px !important;
-  background-color: var(--ksp-red) !important;
+  background-color: var(--ef-red) !important;
   background-image:
     repeating-linear-gradient(90deg, rgba(6, 9, 17, 0.36) 0 1px, transparent 1px 3px),
     repeating-linear-gradient(0deg, rgba(6, 9, 17, 0.36) 0 1px, transparent 1px 3px) !important;
-  border: 1px solid var(--ksp-border-inner);
+  border: 1px solid var(--ef-border-inner);
   border-radius: 2px !important;
   overflow: hidden;
   clip-path: polygon(
@@ -1459,7 +1459,7 @@ h4.ui.top.attached.warning.header {
 }
 
 .diff-stats-bar .diff-stats-add-bar {
-  background-color: var(--ksp-green-bar) !important;
+  background-color: var(--ef-green-bar) !important;
   background-image:
     repeating-linear-gradient(90deg, rgba(6, 9, 17, 0.32) 0 1px, transparent 1px 3px),
     repeating-linear-gradient(0deg, rgba(6, 9, 17, 0.32) 0 1px, transparent 1px 3px) !important;
@@ -1471,23 +1471,23 @@ h4.ui.top.attached.warning.header {
   background-color: #131c36 !important;
   background-image: radial-gradient(rgba(90, 114, 242, 0.24) 1px, transparent 1px) !important;
   background-size: 4px 4px !important;
-  color: var(--ksp-text-secondary) !important;
-  border-top: 1px solid var(--ksp-border-inner) !important;
-  border-bottom: 1px solid var(--ksp-border-inner) !important;
+  color: var(--ef-text-secondary) !important;
+  border-top: 1px solid var(--ef-border-inner) !important;
+  border-bottom: 1px solid var(--ef-border-inner) !important;
 }
 
 .code-diff-unified .add-code td.lines-type-marker,
 .code-diff-split .add-code td.lines-num-new {
-  box-shadow: inset 3px 0 0 var(--ksp-green);
+  box-shadow: inset 3px 0 0 var(--ef-green);
 }
 
 .code-diff-unified .del-code td.lines-type-marker,
 .code-diff-split .del-code td.lines-num-old {
-  box-shadow: inset 3px 0 0 var(--ksp-red);
+  box-shadow: inset 3px 0 0 var(--ef-red);
 }
 
 /* ==========================================================================
- * 8. Unified HUD Cards (.flex-list > .flex-item, Milestones) + VESSEL Capsule
+ * 8. Unified HUD Cards (.flex-list > .flex-item, Milestones) + Status Capsule
  * ========================================================================== */
 .explore .flex-list,
 .repository .flex-list,
@@ -1508,8 +1508,8 @@ h4.ui.top.attached.warning.header {
 .packages .flex-list > .flex-item,
 #activity-feed.flex-list > .flex-item,
 .milestone-list > li.milestone-card {
-  background-color: var(--ksp-window) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  background-color: var(--ef-window) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-radius: 4px !important;
   padding: 12px 18px 12px 14px !important;
   box-shadow: 0 2px 6px rgba(2, 5, 12, 0.22);
@@ -1517,7 +1517,7 @@ h4.ui.top.attached.warning.header {
   transition: border-color 140ms ease, background-color 140ms ease, box-shadow 140ms ease;
 }
 
-/* Right-edge VESSEL ACTIONS vertical status capsule pill */
+/* Right-edge vertical status capsule pill */
 .explore .flex-list > .flex-item::after,
 #issue-list.flex-list > .flex-item::after,
 .run-list.flex-list > .flex-item::after,
@@ -1533,7 +1533,7 @@ h4.ui.top.attached.warning.header {
   width: 3px;
   height: 22px;
   border-radius: 2px;
-  background: var(--ksp-cobalt);
+  background: var(--ef-cobalt);
   opacity: 0.62;
   transition: background-color 140ms ease, box-shadow 140ms ease, opacity 140ms ease;
 }
@@ -1546,10 +1546,10 @@ h4.ui.top.attached.warning.header {
 .packages .flex-list > .flex-item:hover,
 #activity-feed.flex-list > .flex-item:hover,
 .milestone-list > li.milestone-card:hover {
-  background-color: var(--ksp-hover) !important;
+  background-color: var(--ef-hover) !important;
   background-image: radial-gradient(rgba(90, 114, 242, 0.20) 1px, transparent 1px);
   background-size: 4px 4px;
-  border-color: var(--ksp-corner-tick) !important;
+  border-color: var(--ef-corner-tick) !important;
   box-shadow: 0 2px 10px rgba(90, 114, 242, 0.24);
 }
 
@@ -1560,7 +1560,7 @@ h4.ui.top.attached.warning.header {
 .organization.profile .flex-list > .flex-item:hover::after,
 .packages .flex-list > .flex-item:hover::after,
 .milestone-list > li.milestone-card:hover::after {
-  background: var(--ksp-green);
+  background: var(--ef-green);
   box-shadow: 0 0 8px rgba(44, 232, 110, 0.65);
   opacity: 1;
 }
@@ -1573,24 +1573,24 @@ h4.ui.top.attached.warning.header {
 .packages .flex-list > .flex-item + .flex-item,
 #activity-feed.flex-list > .flex-item + .flex-item,
 .milestone-list > li.milestone-card + li.milestone-card {
-  border-top: 1px solid var(--ksp-border-outer) !important;
+  border-top: 1px solid var(--ef-border-outer) !important;
 }
 
 .explore .flex-item-title a.name,
 .user.profile .flex-item-title a.name,
 #issue-list .issue-title {
-  color: var(--ksp-text) !important;
+  color: var(--ef-text) !important;
   font-weight: 700;
 }
 
 .explore .flex-item-body,
 .user.profile .flex-item-body {
-  color: var(--ksp-text-secondary) !important;
+  color: var(--ef-text-secondary) !important;
   font-size: 12px;
 }
 
 .milestone-list > li.milestone-card .milestone-header {
-  border-bottom: 1px dotted var(--ksp-dots);
+  border-bottom: 1px dotted var(--ef-dots);
   padding-bottom: 8px;
   margin-bottom: 8px;
 }
@@ -1602,7 +1602,7 @@ h4.ui.top.attached.warning.header {
 .milestone-list > li.milestone-card .milestone-toolbar {
   margin-top: 4px;
   font-size: 11.5px;
-  color: var(--ksp-text-muted);
+  color: var(--ef-text-muted);
 }
 
 /* ==========================================================================
@@ -1613,9 +1613,9 @@ h4.ui.top.attached.warning.header {
 .ui.button,
 button.ui.button {
   border-radius: 2px !important;
-  border: 1px solid var(--ksp-border-inner) !important;
-  background-color: var(--ksp-button) !important;
-  color: var(--ksp-text) !important;
+  border: 1px solid var(--ef-border-inner) !important;
+  background-color: var(--ef-button) !important;
+  color: var(--ef-text) !important;
   letter-spacing: 0.03em;
   transition: border-color 140ms ease, background-color 140ms ease, color 140ms ease, box-shadow 140ms ease;
 }
@@ -1624,22 +1624,22 @@ button.ui.button {
 .button:focus-visible,
 .ui.button:hover,
 button.ui.button:hover {
-  background-color: var(--ksp-hover) !important;
-  border-color: var(--ksp-border-outer) !important;
-  color: var(--ksp-text) !important;
+  background-color: var(--ef-hover) !important;
+  border-color: var(--ef-border-outer) !important;
+  color: var(--ef-text) !important;
 }
 
-/* Primary / Cobalt Wireframe Buttons (both Forgejo 17 .button.primary and Fomantic .ui.button.primary) */
+/* Primary / Cobalt Wireframe Buttons (modern .button.primary and legacy .ui.button.primary) */
 .button.primary,
 .ui.ui.ui.button:not(.inverted, .basic).primary,
 .ui.ui.ui.button:not(.inverted, .basic).blue {
   --button-background: rgba(90, 114, 242, 0.20);
-  --button-background-hover: var(--ksp-cobalt);
-  --button-border-color: var(--ksp-cobalt);
-  --button-color: var(--ksp-text);
+  --button-background-hover: var(--ef-cobalt);
+  --button-border-color: var(--ef-cobalt);
+  --button-color: var(--ef-text);
   background-color: rgba(90, 114, 242, 0.20) !important;
-  border: 1px solid var(--ksp-cobalt) !important;
-  color: var(--ksp-text) !important;
+  border: 1px solid var(--ef-cobalt) !important;
+  color: var(--ef-text) !important;
 }
 
 .button.primary:hover,
@@ -1647,57 +1647,57 @@ button.ui.button:hover {
 .ui.ui.ui.button:not(.inverted, .basic).primary:hover,
 .ui.ui.ui.button:not(.inverted, .basic).blue:hover {
   background-color: #3b4fc4 !important;
-  border-color: var(--ksp-corner-tick) !important;
+  border-color: var(--ef-corner-tick) !important;
   color: #ffffff !important;
   box-shadow: 0 0 10px rgba(90, 114, 242, 0.42);
 }
 
 /* Secondary Wireframe Buttons */
 .button.secondary {
-  --button-background: var(--ksp-button);
-  --button-background-hover: var(--ksp-hover);
-  --button-border-color: var(--ksp-border-inner);
-  --button-color: var(--ksp-text-secondary);
-  background-color: var(--ksp-button) !important;
-  border: 1px solid var(--ksp-border-inner) !important;
-  color: var(--ksp-text-secondary) !important;
+  --button-background: var(--ef-button);
+  --button-background-hover: var(--ef-hover);
+  --button-border-color: var(--ef-border-inner);
+  --button-color: var(--ef-text-secondary);
+  background-color: var(--ef-button) !important;
+  border: 1px solid var(--ef-border-inner) !important;
+  color: var(--ef-text-secondary) !important;
 }
 
 .button.secondary:hover,
 .button.secondary:focus-visible {
-  background-color: var(--ksp-hover) !important;
-  border-color: var(--ksp-border-outer) !important;
-  color: var(--ksp-text) !important;
+  background-color: var(--ef-hover) !important;
+  border-color: var(--ef-border-outer) !important;
+  color: var(--ef-text) !important;
 }
 
-/* Green / Launch / Positive Wireframe Buttons (also anchors PR merge action) */
+/* Green / Positive Wireframe Buttons (also anchors PR merge action) */
 .ui.ui.ui.button:not(.inverted, .basic).green,
 .ui.ui.ui.button:not(.inverted, .basic).positive,
 .merge-section .merge-button.ui.button {
   background-color: rgba(44, 232, 110, 0.16) !important;
-  border: 1px solid var(--ksp-green) !important;
-  color: var(--ksp-green) !important;
+  border: 1px solid var(--ef-green) !important;
+  color: var(--ef-green) !important;
 }
 
 .ui.ui.ui.button:not(.inverted, .basic).green:hover,
 .ui.ui.ui.button:not(.inverted, .basic).positive:hover,
 .merge-section .merge-button.ui.button:hover {
-  background-color: var(--ksp-green-bar) !important;
-  border-color: var(--ksp-green) !important;
-  color: var(--ksp-text-on-green) !important;
+  background-color: var(--ef-green-bar) !important;
+  border-color: var(--ef-green) !important;
+  color: var(--ef-text-on-green) !important;
   box-shadow: 0 0 10px rgba(44, 232, 110, 0.42);
 }
 
-/* Danger / Abort Wireframe Buttons (WCAG AA compliant at rest 5.96:1 and hover 5.60:1) */
+/* Danger / Destructive Wireframe Buttons (WCAG AA compliant at rest 5.96:1 and hover 5.60:1) */
 .button.danger,
 .ui.ui.ui.button:not(.inverted, .basic).red,
 .ui.ui.ui.button:not(.inverted, .basic).negative {
   --button-background: rgba(240, 82, 82, 0.16);
-  --button-background-hover: var(--ksp-red-overload);
-  --button-border-color: var(--ksp-red);
+  --button-background-hover: var(--ef-red-overload);
+  --button-border-color: var(--ef-red);
   --button-color: #ff7676;
   background-color: rgba(240, 82, 82, 0.16) !important;
-  border: 1px solid var(--ksp-red) !important;
+  border: 1px solid var(--ef-red) !important;
   color: #ff7676 !important;
 }
 
@@ -1705,17 +1705,17 @@ button.ui.button:hover {
 .button.danger:focus-visible,
 .ui.ui.ui.button:not(.inverted, .basic).red:hover,
 .ui.ui.ui.button:not(.inverted, .basic).negative:hover {
-  background-color: var(--ksp-red-overload) !important;
+  background-color: var(--ef-red-overload) !important;
   border-color: #ff7676 !important;
   color: #ffffff !important;
   box-shadow: 0 0 10px rgba(240, 82, 82, 0.44);
 }
 
-/* Crisp Keyboard Focus Rings — KSP2 R&D Tech-Tree Dashed Selection Frame */
+/* Crisp Keyboard Focus Rings — Dashed HUD Selection Frame */
 .button:focus-visible,
 .ui.button:focus-visible,
 dialog button:focus-visible {
-  outline: 2px dashed var(--ksp-corner-tick) !important;
+  outline: 2px dashed var(--ef-corner-tick) !important;
   outline-offset: 2px !important;
 }
 
@@ -1725,7 +1725,7 @@ dialog button.red:focus-visible {
   outline-color: #ff7676 !important;
 }
 
-/* KSP2 [ RESEARCH ] / [ CLEAR RESULTS ] Square Bracket Accents on Hero CTAs */
+/* Square Bracket [ ... ] Accents on Primary Hero CTAs */
 .merge-section .merge-button.primary > .ui.button:not(.dropdown)::before,
 .merge-section .merge-button.green > .ui.button:not(.dropdown)::before,
 .page-content.user.signin form button.ui.primary.button::before,
@@ -1776,63 +1776,63 @@ dialog .actions button.danger:hover::after {
 .ui.ui.ui.label:not(.inverted, .basic).green,
 .issue-state-label.green {
   background-color: rgba(44, 232, 110, 0.15) !important;
-  border: 1px solid var(--ksp-green) !important;
-  color: var(--ksp-green) !important;
+  border: 1px solid var(--ef-green) !important;
+  color: var(--ef-green) !important;
 }
 
 .ui.ui.ui.label:not(.inverted, .basic).purple,
 .issue-state-label.purple {
   background-color: rgba(217, 92, 198, 0.15) !important;
-  border: 1px solid var(--ksp-magenta) !important;
-  color: var(--ksp-magenta) !important;
+  border: 1px solid var(--ef-magenta) !important;
+  color: var(--ef-magenta) !important;
 }
 
 .ui.ui.ui.label:not(.inverted, .basic).red,
 .issue-state-label.red {
   background-color: rgba(240, 82, 82, 0.15) !important;
-  border: 1px solid var(--ksp-red) !important;
-  color: var(--ksp-red) !important;
+  border: 1px solid var(--ef-red) !important;
+  color: var(--ef-red) !important;
 }
 
 .ui.ui.ui.label:not(.inverted, .basic).yellow,
 .issue-state-label.yellow {
   background-color: rgba(200, 214, 90, 0.15) !important;
-  border: 1px solid var(--ksp-yellow) !important;
-  color: var(--ksp-yellow) !important;
+  border: 1px solid var(--ef-yellow) !important;
+  color: var(--ef-yellow) !important;
 }
 
 .ui.ui.ui.label:not(.inverted, .basic).orange,
 .issue-state-label.orange {
   background-color: rgba(224, 154, 75, 0.15) !important;
-  border: 1px solid var(--ksp-amber) !important;
-  color: var(--ksp-amber) !important;
+  border: 1px solid var(--ef-amber) !important;
+  color: var(--ef-amber) !important;
 }
 
 .issue-state-label.grey,
 .ui.ui.ui.label:not(.inverted, .basic).grey {
   background-color: rgba(107, 128, 166, 0.16) !important;
-  border: 1px solid var(--ksp-text-muted) !important;
-  color: var(--ksp-text-secondary) !important;
+  border: 1px solid var(--ef-text-muted) !important;
+  color: var(--ef-text-secondary) !important;
 }
 
 /* Forgejo 17 .switch Toggles (Issues / PRs / Labels-Milestones / Editor Tabs) */
 .switch {
-  background: var(--ksp-window) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  background: var(--ef-window) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-radius: 4px !important;
   padding: 2px;
 }
 
 .switch > .item {
   border-radius: 2px !important;
-  color: var(--ksp-text-secondary) !important;
+  color: var(--ef-text-secondary) !important;
   font-size: 12px;
 }
 
 .switch > .active.item {
   background: rgba(90, 114, 242, 0.24) !important;
-  outline: 1px solid var(--ksp-cobalt) !important;
-  color: var(--ksp-text) !important;
+  outline: 1px solid var(--ef-cobalt) !important;
+  color: var(--ef-text) !important;
 }
 
 /* Scoped Text Inputs, Textareas & Selects (NEVER breaks checkboxes, radios, Tom Select, or errors!) */
@@ -1840,18 +1840,18 @@ input:not([type="checkbox"], [type="radio"], [type="range"], [type="color"], [ty
 textarea,
 select,
 .ui.selection.dropdown {
-  background-color: var(--ksp-input);
-  border: 1px solid var(--ksp-border-inner);
+  background-color: var(--ef-input);
+  border: 1px solid var(--ef-border-inner);
   border-radius: 2px;
-  color: var(--ksp-text);
+  color: var(--ef-text);
   transition: border-color 130ms ease, box-shadow 130ms ease;
 }
 
 .ts-wrapper .ts-control {
-  background-color: var(--ksp-input) !important;
-  border: 1px solid var(--ksp-border-inner) !important;
+  background-color: var(--ef-input) !important;
+  border: 1px solid var(--ef-border-inner) !important;
   border-radius: 2px !important;
-  color: var(--ksp-text) !important;
+  color: var(--ef-text) !important;
 }
 
 .ts-wrapper .ts-control input[type="text"] {
@@ -1861,10 +1861,10 @@ select,
 }
 
 .ts-dropdown {
-  background-color: var(--ksp-window) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  background-color: var(--ef-window) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-radius: 4px !important;
-  color: var(--ksp-text) !important;
+  color: var(--ef-text) !important;
 }
 
 input:not([type="checkbox"], [type="radio"], [type="range"], [type="color"], [type="hidden"], [type="file"]):focus,
@@ -1873,11 +1873,11 @@ textarea:focus,
 .ui.form textarea:focus,
 select:focus,
 .ui.selection.dropdown.active {
-  border-color: var(--ksp-corner-tick) !important;
+  border-color: var(--ef-corner-tick) !important;
   box-shadow: 0 0 0 2px rgba(120, 180, 255, 0.34) !important;
 }
 
-/* Custom KSP2 Pixel Diagonal Double-Arrow Resize Grip on <textarea> (Chromium + Firefox!) */
+/* Custom Pixel Diagonal Double-Arrow Resize Grip on <textarea> (Chromium + Firefox) */
 textarea:not([readonly]) {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='11' viewBox='0 0 11 11' shape-rendering='crispEdges'%3E%3Cg fill='%238fa9e0'%3E%3Crect x='2' y='2' width='3' height='1'/%3E%3Crect x='2' y='3' width='1' height='2'/%3E%3Crect x='3' y='3' width='1' height='1'/%3E%3Crect x='5' y='5' width='1' height='1' fill='%235266a8'/%3E%3Crect x='7' y='7' width='1' height='1'/%3E%3Crect x='8' y='6' width='1' height='3'/%3E%3Crect x='6' y='8' width='3' height='1'/%3E%3C/g%3E%3C/svg%3E");
   background-position: right 3px bottom 3px;
@@ -1889,17 +1889,17 @@ textarea:not([readonly]):focus {
 }
 
 textarea::-webkit-resizer {
-  background-color: var(--ksp-input);
+  background-color: var(--ef-input);
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='11' viewBox='0 0 11 11' shape-rendering='crispEdges'%3E%3Cg fill='%238fa9e0'%3E%3Crect x='2' y='2' width='3' height='1'/%3E%3Crect x='2' y='3' width='1' height='2'/%3E%3Crect x='3' y='3' width='1' height='1'/%3E%3Crect x='5' y='5' width='1' height='1' fill='%235266a8'/%3E%3Crect x='7' y='7' width='1' height='1'/%3E%3Crect x='8' y='6' width='1' height='3'/%3E%3Crect x='6' y='8' width='3' height='1'/%3E%3C/g%3E%3C/svg%3E");
   background-position: right 2px bottom 2px;
   background-repeat: no-repeat;
-  border-top: 1px dotted var(--ksp-border-inner);
-  border-left: 1px dotted var(--ksp-border-inner);
+  border-top: 1px dotted var(--ef-border-inner);
+  border-left: 1px dotted var(--ef-border-inner);
 }
 
 textarea:focus::-webkit-resizer {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='11' viewBox='0 0 11 11' shape-rendering='crispEdges'%3E%3Cg fill='%2378b4ff'%3E%3Crect x='2' y='2' width='3' height='1'/%3E%3Crect x='2' y='3' width='1' height='2'/%3E%3Crect x='3' y='3' width='1' height='1'/%3E%3Crect x='5' y='5' width='1' height='1' fill='%232ce86e'/%3E%3Crect x='7' y='7' width='1' height='1'/%3E%3Crect x='8' y='6' width='1' height='3'/%3E%3Crect x='6' y='8' width='3' height='1'/%3E%3C/g%3E%3C/svg%3E");
-  border-color: var(--ksp-border-outer);
+  border-color: var(--ef-border-outer);
 }
 
 .ui.filter.menu .disabled.dropdown {
@@ -1911,7 +1911,7 @@ textarea:focus::-webkit-resizer {
 .ui.form .field.error textarea,
 .ui.form .field.error select,
 .ui.input.error > input {
-  border-color: var(--ksp-red) !important;
+  border-color: var(--ef-red) !important;
   background-color: rgba(240, 82, 82, 0.10) !important;
 }
 
@@ -1923,24 +1923,24 @@ input:-webkit-autofill:focus,
 .ui.form .field.field input:-webkit-autofill:focus {
   -webkit-box-shadow: 0 0 0 100px #101b33 inset !important;
   box-shadow: 0 0 0 100px #101b33 inset !important;
-  -webkit-text-fill-color: var(--ksp-text) !important;
-  caret-color: var(--ksp-corner-tick) !important;
+  -webkit-text-fill-color: var(--ef-text) !important;
+  caret-color: var(--ef-corner-tick) !important;
 }
 
 /* File Selector Input Button */
 input[type="file"] {
-  background-color: var(--ksp-input);
-  border: 1px dashed var(--ksp-border-inner);
+  background-color: var(--ef-input);
+  border: 1px dashed var(--ef-border-inner);
   border-radius: 2px;
-  color: var(--ksp-text-secondary);
+  color: var(--ef-text-secondary);
   padding: 4px 8px;
 }
 
 input[type="file"]::file-selector-button {
   background-color: rgba(90, 114, 242, 0.18);
-  border: 1px solid var(--ksp-cobalt);
+  border: 1px solid var(--ef-cobalt);
   border-radius: 2px;
-  color: var(--ksp-text);
+  color: var(--ef-text);
   font-family: var(--fonts-regular);
   font-size: 11.5px;
   padding: 4px 10px;
@@ -1950,78 +1950,78 @@ input[type="file"]::file-selector-button {
 }
 
 input[type="file"]::file-selector-button:hover {
-  background-color: var(--ksp-cobalt);
-  border-color: var(--ksp-corner-tick);
+  background-color: var(--ef-cobalt);
+  border-color: var(--ef-corner-tick);
 }
 
-/* KSP2 Pixel-Framed Checkboxes (Neon-Green Checked State — Trip Planner / Action Group Style!) */
+/* Pixel-Framed Checkboxes (Neon-Green Checked State) */
 :is(form, .markup, .ui.checkbox) input[type="checkbox"] {
   appearance: none;
   -webkit-appearance: none;
-  background-color: var(--ksp-input) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  background-color: var(--ef-input) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-radius: 2px !important;
   transition: background-color 120ms ease, border-color 120ms ease, box-shadow 120ms ease;
 }
 
 :is(form, .markup, .ui.checkbox) input[type="checkbox"]:not([disabled]):hover {
-  border-color: var(--ksp-corner-tick) !important;
-  background-color: var(--ksp-hover) !important;
+  border-color: var(--ef-corner-tick) !important;
+  background-color: var(--ef-hover) !important;
 }
 
 :is(form, .markup, .ui.checkbox) input[type="checkbox"]:checked {
-  background-color: var(--ksp-green-bar) !important;
-  border-color: var(--ksp-green) !important;
+  background-color: var(--ef-green-bar) !important;
+  border-color: var(--ef-green) !important;
   box-shadow: 0 0 6px rgba(44, 232, 110, 0.35);
 }
 
 :is(form, .markup, .ui.checkbox) input[type="checkbox"]:checked::after {
-  background-color: var(--ksp-text-on-green) !important;
+  background-color: var(--ef-text-on-green) !important;
 }
 
-/* KSP2 Radio Buttons (Trip Planner Neon-Green Glowing Indicator!) */
+/* Wireframe Radio Buttons (Neon-Green Glowing Indicator) */
 input[type="radio"] {
   appearance: none;
   -webkit-appearance: none;
   border-radius: 50% !important;
-  background-color: var(--ksp-input) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  background-color: var(--ef-input) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   position: relative;
   vertical-align: middle;
   transition: border-color 120ms ease, box-shadow 120ms ease;
 }
 
 input[type="radio"]:hover {
-  border-color: var(--ksp-corner-tick) !important;
+  border-color: var(--ef-corner-tick) !important;
 }
 
 input[type="radio"]:checked {
-  border-color: var(--ksp-green) !important;
+  border-color: var(--ef-green) !important;
   box-shadow: 0 0 6px rgba(44, 232, 110, 0.40);
-  background-image: radial-gradient(circle, var(--ksp-green-bar) 0 42%, transparent 48%) !important;
+  background-image: radial-gradient(circle, var(--ef-green-bar) 0 42%, transparent 48%) !important;
 }
 
-/* KSP2 Action Group Manager Pill Toggle Switches */
+/* Electric Feel Sharp Toggle Switches */
 .ui.toggle.checkbox label::before {
-  background-color: var(--ksp-void) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  background-color: var(--ef-void) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-radius: 4px !important;
 }
 
 .ui.toggle.checkbox input:checked ~ label::before,
 .ui.toggle.checkbox input:focus:checked ~ label::before {
-  background-color: var(--ksp-green-bar) !important;
-  border: 1px solid var(--ksp-green) !important;
+  background-color: var(--ef-green-bar) !important;
+  border: 1px solid var(--ef-green) !important;
   box-shadow: 0 0 8px rgba(44, 232, 110, 0.35);
 }
 
 .ui.toggle.checkbox label::after {
-  background: var(--ksp-text) !important;
+  background: var(--ef-text) !important;
   border-radius: 2px !important;
   box-shadow: 0 1px 2px rgba(2, 5, 12, 0.5) !important;
 }
 
-/* KSP2 ΔV TOOL Range Sliders (Void Recessed Track + Dotted Rail + Silver Pill Thumb) */
+/* Telemetry Range Sliders (Void Recessed Track + Dotted Rail + Silver Pill Thumb) */
 input[type="range"] {
   appearance: none;
   -webkit-appearance: none;
@@ -2031,12 +2031,12 @@ input[type="range"] {
 
 input[type="range"]::-webkit-slider-runnable-track {
   height: 10px;
-  background-color: var(--ksp-void);
-  background-image: repeating-linear-gradient(90deg, var(--ksp-border-inner) 0 3px, transparent 3px 6px);
+  background-color: var(--ef-void);
+  background-image: repeating-linear-gradient(90deg, var(--ef-border-inner) 0 3px, transparent 3px 6px);
   background-size: calc(100% - 8px) 1px;
   background-position: center;
   background-repeat: no-repeat;
-  border: 1px solid var(--ksp-border-inner);
+  border: 1px solid var(--ef-border-inner);
   border-radius: 2px;
 }
 
@@ -2045,62 +2045,62 @@ input[type="range"]::-webkit-slider-thumb {
   width: 6px;
   height: 16px;
   margin-top: -4px;
-  background: var(--ksp-text);
-  border: 1px solid var(--ksp-corner-tick);
+  background: var(--ef-text);
+  border: 1px solid var(--ef-corner-tick);
   border-radius: 2px;
   box-shadow: 0 0 6px rgba(120, 180, 255, 0.40);
 }
 
 input[type="range"]::-moz-range-track {
   height: 10px;
-  background-color: var(--ksp-void);
-  background-image: repeating-linear-gradient(90deg, var(--ksp-border-inner) 0 3px, transparent 3px 6px);
+  background-color: var(--ef-void);
+  background-image: repeating-linear-gradient(90deg, var(--ef-border-inner) 0 3px, transparent 3px 6px);
   background-size: calc(100% - 8px) 1px;
   background-position: center;
   background-repeat: no-repeat;
-  border: 1px solid var(--ksp-border-inner);
+  border: 1px solid var(--ef-border-inner);
   border-radius: 2px;
 }
 
 input[type="range"]::-moz-range-thumb {
   width: 6px;
   height: 16px;
-  background: var(--ksp-text);
-  border: 1px solid var(--ksp-corner-tick);
+  background: var(--ef-text);
+  border: 1px solid var(--ef-corner-tick);
   border-radius: 2px;
   box-shadow: 0 0 6px rgba(120, 180, 255, 0.40);
 }
 
 /* Form Labels, Help Text, Fieldsets & Dotted Dividers */
 .ui.form .field > label {
-  color: var(--ksp-text) !important;
+  color: var(--ef-text) !important;
   font-size: 12.5px;
   letter-spacing: 0.02em;
 }
 
 .ui.form .help,
 .form .help {
-  color: var(--ksp-text-muted) !important;
+  color: var(--ef-text-muted) !important;
   font-size: 11.5px;
 }
 
 fieldset > legend {
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: var(--ksp-text) !important;
+  color: var(--ef-text) !important;
   font-size: 12px;
   font-weight: 700;
 }
 
 fieldset > legend::before {
   content: "// ";
-  color: var(--ksp-cobalt);
+  color: var(--ef-cobalt);
 }
 
 .divider:not(.divider-text) {
   border-top: 0 !important;
   height: 1px !important;
-  background: repeating-linear-gradient(90deg, var(--ksp-dots) 0 2px, transparent 2px 6px) !important;
+  background: repeating-linear-gradient(90deg, var(--ef-dots) 0 2px, transparent 2px 6px) !important;
 }
 
 /* Dropdowns & Tippy Popups */
@@ -2109,11 +2109,11 @@ details.dropdown > .content,
 .tippy-box[data-theme="menu"],
 .tippy-box[data-theme="tooltip"],
 .tippy-box[data-theme="box-with-header"] {
-  background-color: var(--ksp-window) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  background-color: var(--ef-window) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-radius: 4px !important;
   box-shadow: 0 3px 12px rgba(2, 5, 12, 0.45) !important;
-  color: var(--ksp-text) !important;
+  color: var(--ef-text) !important;
 }
 
 details.dropdown > .content > .header,
@@ -2121,55 +2121,55 @@ details.dropdown > .content > .header,
   text-transform: uppercase;
   font-size: 10.5px !important;
   letter-spacing: 0.06em;
-  color: var(--ksp-text-muted) !important;
+  color: var(--ef-text-muted) !important;
 }
 
 details.dropdown > .content > hr,
 .ui.dropdown .menu > .divider {
-  border-top: 1px dotted var(--ksp-dots) !important;
+  border-top: 1px dotted var(--ef-dots) !important;
 }
 
 details.dropdown > .content > ul > li > a:hover,
 details.dropdown > .content > ul > li > button:hover,
 .ui.dropdown .menu > .item:hover,
 .tippy-box[data-theme="menu"] .tippy-target > .item:hover {
-  background-color: var(--ksp-hover) !important;
-  color: var(--ksp-text) !important;
+  background-color: var(--ef-hover) !important;
+  color: var(--ef-text) !important;
 }
 
 details.dropdown > .content > ul > li > a.active,
 .ui.dropdown .menu > .active.item,
 .ui.dropdown .menu > .selected.item {
   background-color: rgba(90, 114, 242, 0.22) !important;
-  color: var(--ksp-text) !important;
+  color: var(--ef-text) !important;
 }
 
 /* Pagination */
 .ui.pagination.menu {
-  background: var(--ksp-window) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  background: var(--ef-window) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-radius: 4px !important;
 }
 
 .ui.pagination.menu .active.item {
   background: rgba(90, 114, 242, 0.25) !important;
-  color: var(--ksp-text) !important;
+  color: var(--ef-text) !important;
 }
 
 /* ==========================================================================
- * 10. KSP2 Flight HUD Native <dialog>, .ui.modal & Hazard Messages
- *     Inspired directly by SYS-RESOURCES (--/ x + ==== + bottom checker strip)
- *     and TRIP PLANNER (diagonal caution/abort hazard bands)!
+ * 10. Electric Feel Native <dialog>, .ui.modal & Hazard Messages
+ *     Titlebar badge + dashed leader (--------/) + double-dashed ==== divider,
+ *     corner ticks, diagonal hazard bands, and 2-row bottom pixel checker strip
  * ========================================================================== */
 dialog,
 .ui.modal {
   background-color: #090d17 !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-radius: 4px !important;
   box-shadow:
     0 8px 28px rgba(2, 5, 12, 0.78),
     0 0 0 1px rgba(82, 102, 168, 0.22) !important;
-  color: var(--ksp-text-body) !important;
+  color: var(--ef-text-body) !important;
   overflow: hidden;
 }
 
@@ -2193,14 +2193,14 @@ dialog > article::before {
   pointer-events: none;
   z-index: 5;
   background:
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)) 4px 0 / 8px 1px no-repeat,
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)) 0 4px / 1px 8px no-repeat,
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)) calc(100% - 4px) 0 / 8px 1px no-repeat,
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)) 100% 4px / 1px 8px no-repeat,
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)) 4px 100% / 8px 1px no-repeat,
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)) 0 calc(100% - 4px) / 1px 8px no-repeat,
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)) calc(100% - 4px) 100% / 8px 1px no-repeat,
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)) 100% calc(100% - 4px) / 1px 8px no-repeat;
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)) 4px 0 / 8px 1px no-repeat,
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)) 0 4px / 1px 8px no-repeat,
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)) calc(100% - 4px) 0 / 8px 1px no-repeat,
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)) 100% 4px / 1px 8px no-repeat,
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)) 4px 100% / 8px 1px no-repeat,
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)) 0 calc(100% - 4px) / 1px 8px no-repeat,
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)) calc(100% - 4px) 100% / 8px 1px no-repeat,
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)) 100% calc(100% - 4px) / 1px 8px no-repeat;
 }
 
 dialog > article::after,
@@ -2212,8 +2212,8 @@ dialog > article::after,
   bottom: 4px;
   height: 4px;
   background-image:
-    repeating-linear-gradient(90deg, var(--ksp-checker) 0 2px, transparent 2px 4px),
-    repeating-linear-gradient(90deg, transparent 0 2px, var(--ksp-checker) 2px 4px);
+    repeating-linear-gradient(90deg, var(--ef-checker) 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(90deg, transparent 0 2px, var(--ef-checker) 2px 4px);
   background-size: 100% 2px, 100% 2px;
   background-position: 0 0, 0 2px;
   background-repeat: no-repeat;
@@ -2226,31 +2226,31 @@ dialog > article > header,
   display: flex !important;
   align-items: center !important;
   gap: 8px !important;
-  background-color: var(--ksp-window) !important;
+  background-color: var(--ef-window) !important;
   border-bottom: 0 !important;
   padding: 12px 16px 16px !important;
   font-size: 13px !important;
   font-weight: 700 !important;
   letter-spacing: 0.06em !important;
   text-transform: uppercase !important;
-  color: var(--ksp-text) !important;
+  color: var(--ef-text) !important;
   background-image:
     radial-gradient(rgba(90, 114, 242, 0.16) 1px, transparent 1px),
-    repeating-linear-gradient(90deg, var(--ksp-double-dash) 0 4px, transparent 4px 6px),
-    repeating-linear-gradient(90deg, var(--ksp-double-dash) 0 4px, transparent 4px 6px) !important;
+    repeating-linear-gradient(90deg, var(--ef-double-dash) 0 4px, transparent 4px 6px),
+    repeating-linear-gradient(90deg, var(--ef-double-dash) 0 4px, transparent 4px 6px) !important;
   background-size: 4px 4px, calc(100% - 14px) 1px, calc(100% - 14px) 1px !important;
   background-position: 0 0, 7px calc(100% - 5px), 7px calc(100% - 3px) !important;
   background-repeat: repeat, no-repeat, no-repeat !important;
 }
 
-/* KSP2 10x10 Cobalt Pixel Indicator Badge on Dialog Header */
+/* 10x10 Cobalt Pixel Indicator Badge on Dialog Header */
 dialog > article > header::before,
 .ui.modal > .header::before {
   content: "";
   flex: 0 0 10px;
   width: 10px;
   height: 10px;
-  background: var(--ksp-cobalt);
+  background: var(--ef-cobalt);
   box-shadow: inset 2px 2px 0 rgba(230, 238, 252, 0.25), 0 0 6px rgba(90, 114, 242, 0.45);
   clip-path: polygon(
     2px 0, 8px 0, 8px 2px, 10px 2px,
@@ -2259,7 +2259,7 @@ dialog > article > header::before,
   );
 }
 
-/* KSP2 Dashed Leader + Pixel Diagonal Slash (--------/) */
+/* Dashed Titlebar Leader + Diagonal Slash (--------/) */
 dialog > article > header::after,
 .ui.modal > .header::after {
   content: "/";
@@ -2270,11 +2270,11 @@ dialog > article > header::after,
   font-size: 11px;
   font-weight: 700;
   line-height: 1;
-  color: var(--ksp-corner-tick);
+  color: var(--ef-corner-tick);
   order: 2;
   background: repeating-linear-gradient(
     90deg,
-    var(--ksp-dash) 0 4px,
+    var(--ef-dash) 0 4px,
     transparent 4px 8px
   ) left center / calc(100% - 14px) 1px no-repeat;
 }
@@ -2285,20 +2285,20 @@ dialog > article > header .toast-close {
   border: 1px solid transparent;
   border-radius: 2px;
   padding: 2px 4px;
-  color: var(--ksp-text-secondary);
+  color: var(--ef-text-secondary);
 }
 
 dialog > article > header .toast-close:hover {
   background-color: #36141b !important;
-  border-color: var(--ksp-red) !important;
-  color: var(--ksp-text) !important;
+  border-color: var(--ef-red) !important;
+  color: var(--ef-text) !important;
 }
 
 dialog .content,
 .ui.modal > .content,
 .ui.modal form > .content {
   background-color: #090d17 !important;
-  color: var(--ksp-text-body) !important;
+  color: var(--ef-text-body) !important;
   padding: 16px 18px !important;
 }
 
@@ -2307,11 +2307,11 @@ dialog footer.actions,
 .ui.modal > .actions,
 .ui.modal .content + .actions,
 .ui.modal .content + form > .actions {
-  background-color: var(--ksp-header) !important;
+  background-color: var(--ef-header) !important;
   border-top: 0 !important;
   padding: 12px 18px !important;
   position: relative;
-  background-image: repeating-linear-gradient(90deg, var(--ksp-dots) 0 1px, transparent 1px 4px);
+  background-image: repeating-linear-gradient(90deg, var(--ef-dots) 0 1px, transparent 1px 4px);
   background-size: calc(100% - 14px) 1px;
   background-position: 7px 0;
   background-repeat: no-repeat;
@@ -2332,14 +2332,14 @@ dialog[id*="delete"] > article::before,
 dialog[id*="archive"] > article::before,
 dialog[id*="transfer"] > article::before {
   background:
-    linear-gradient(var(--ksp-red), var(--ksp-red)) 4px 0 / 8px 1px no-repeat,
-    linear-gradient(var(--ksp-red), var(--ksp-red)) 0 4px / 1px 8px no-repeat,
-    linear-gradient(var(--ksp-red), var(--ksp-red)) calc(100% - 4px) 0 / 8px 1px no-repeat,
-    linear-gradient(var(--ksp-red), var(--ksp-red)) 100% 4px / 1px 8px no-repeat,
-    linear-gradient(var(--ksp-red), var(--ksp-red)) 4px 100% / 8px 1px no-repeat,
-    linear-gradient(var(--ksp-red), var(--ksp-red)) 0 calc(100% - 4px) / 1px 8px no-repeat,
-    linear-gradient(var(--ksp-red), var(--ksp-red)) calc(100% - 4px) 100% / 8px 1px no-repeat,
-    linear-gradient(var(--ksp-red), var(--ksp-red)) 100% calc(100% - 4px) / 1px 8px no-repeat;
+    linear-gradient(var(--ef-red), var(--ef-red)) 4px 0 / 8px 1px no-repeat,
+    linear-gradient(var(--ef-red), var(--ef-red)) 0 4px / 1px 8px no-repeat,
+    linear-gradient(var(--ef-red), var(--ef-red)) calc(100% - 4px) 0 / 8px 1px no-repeat,
+    linear-gradient(var(--ef-red), var(--ef-red)) 100% 4px / 1px 8px no-repeat,
+    linear-gradient(var(--ef-red), var(--ef-red)) 4px 100% / 8px 1px no-repeat,
+    linear-gradient(var(--ef-red), var(--ef-red)) 0 calc(100% - 4px) / 1px 8px no-repeat,
+    linear-gradient(var(--ef-red), var(--ef-red)) calc(100% - 4px) 100% / 8px 1px no-repeat,
+    linear-gradient(var(--ef-red), var(--ef-red)) 100% calc(100% - 4px) / 1px 8px no-repeat;
 }
 
 dialog[id*="delete"] > article::after,
@@ -2367,7 +2367,7 @@ dialog[id*="delete"] > article > header::before,
 dialog[id*="archive"] > article > header::before,
 dialog[id*="transfer"] > article > header::before,
 .ui.modal.delete > .header::before {
-  background: var(--ksp-red);
+  background: var(--ef-red);
   box-shadow: 0 0 8px rgba(240, 82, 82, 0.65);
 }
 
@@ -2375,7 +2375,7 @@ dialog[id*="delete"] > article > header::after,
 dialog[id*="archive"] > article > header::after,
 dialog[id*="transfer"] > article > header::after,
 .ui.modal.delete > .header::after {
-  color: var(--ksp-red);
+  color: var(--ef-red);
   background: repeating-linear-gradient(
     90deg,
     rgba(240, 82, 82, 0.72) 0 4px,
@@ -2383,10 +2383,10 @@ dialog[id*="transfer"] > article > header::after,
   ) left center / calc(100% - 14px) 1px no-repeat;
 }
 
-/* .ui.message, Flash Messages & Toasts — Trip Planner Diagonal Hazard Bands */
+/* .ui.message, Flash Messages & Toasts — Diagonal Hazard Bands */
 .ui.message {
   border-radius: 2px !important;
-  border: 1px solid var(--ksp-border-inner) !important;
+  border: 1px solid var(--ef-border-inner) !important;
   border-inline-start-width: 3px !important;
   background-color: #0c1220 !important;
   box-shadow: inset 0 1px 0 rgba(230, 238, 252, 0.05);
@@ -2396,7 +2396,7 @@ dialog[id*="transfer"] > article > header::after,
 .ui.yellow.message {
   background-color: #14150a !important;
   border-color: rgba(200, 214, 90, 0.65) !important;
-  color: var(--ksp-yellow) !important;
+  color: var(--ef-yellow) !important;
   padding-top: 16px !important;
   padding-bottom: 16px !important;
   background-image:
@@ -2428,22 +2428,22 @@ dialog[id*="transfer"] > article > header::after,
 .ui.green.message {
   background-color: #081710 !important;
   border-color: rgba(44, 232, 110, 0.65) !important;
-  color: var(--ksp-green-soft) !important;
+  color: var(--ef-green-soft) !important;
 }
 
 .ui.info.message,
 .ui.blue.message {
   background-color: #0a1426 !important;
   border-color: rgba(79, 142, 247, 0.65) !important;
-  color: var(--ksp-text) !important;
+  color: var(--ef-text) !important;
 }
 
 .toastify {
-  background: var(--ksp-window) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  background: var(--ef-window) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-radius: 4px !important;
   box-shadow: 0 4px 14px rgba(2, 5, 12, 0.55) !important;
-  color: var(--ksp-text) !important;
+  color: var(--ef-text) !important;
 }
 
 /* ==========================================================================
@@ -2451,23 +2451,23 @@ dialog[id*="transfer"] > article > header::after,
  * ========================================================================== */
 /* Settings & Actions Vertical Sidebar Menu */
 .ui.fluid.vertical.menu {
-  background-color: var(--ksp-window) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  background-color: var(--ef-window) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-radius: 4px !important;
   overflow: hidden;
   box-shadow: 0 2px 6px rgba(2, 5, 12, 0.24);
 }
 
 .ui.fluid.vertical.menu .header.item {
-  background-color: var(--ksp-header) !important;
+  background-color: var(--ef-header) !important;
   background-image:
     radial-gradient(rgba(90, 114, 242, 0.24) 1px, transparent 1px),
-    repeating-linear-gradient(90deg, var(--ksp-double-dash) 0 4px, transparent 4px 6px),
-    repeating-linear-gradient(90deg, var(--ksp-double-dash) 0 4px, transparent 4px 6px) !important;
+    repeating-linear-gradient(90deg, var(--ef-double-dash) 0 4px, transparent 4px 6px),
+    repeating-linear-gradient(90deg, var(--ef-double-dash) 0 4px, transparent 4px 6px) !important;
   background-size: 4px 4px, calc(100% - 12px) 1px, calc(100% - 12px) 1px !important;
   background-position: 0 0, 6px calc(100% - 4px), 6px calc(100% - 2px) !important;
   background-repeat: repeat, no-repeat, no-repeat !important;
-  color: var(--ksp-text) !important;
+  color: var(--ef-text) !important;
   text-transform: uppercase;
   font-size: 11.5px !important;
   font-weight: 700 !important;
@@ -2482,25 +2482,25 @@ dialog[id*="transfer"] > article > header::after,
   width: auto !important;
   height: auto !important;
   background: none !important;
-  color: var(--ksp-cobalt);
+  color: var(--ef-cobalt);
 }
 
 .ui.fluid.vertical.menu > .item:not(.header) {
-  border-top: 1px solid var(--ksp-border-subtle) !important;
-  color: var(--ksp-text-secondary) !important;
+  border-top: 1px solid var(--ef-border-subtle) !important;
+  color: var(--ef-text-secondary) !important;
   position: relative;
   font-size: 12.5px;
   transition: background-color 120ms ease, color 120ms ease;
 }
 
 .ui.fluid.vertical.menu > .item:not(.header):hover {
-  background-color: var(--ksp-hover) !important;
-  color: var(--ksp-text) !important;
+  background-color: var(--ef-hover) !important;
+  color: var(--ef-text) !important;
 }
 
 .ui.fluid.vertical.menu > .active.item {
   background-color: rgba(90, 114, 242, 0.18) !important;
-  color: var(--ksp-text) !important;
+  color: var(--ef-text) !important;
   font-weight: 700;
 }
 
@@ -2513,7 +2513,7 @@ dialog[id*="transfer"] > article > header::after,
   width: 3px;
   height: 18px;
   border-radius: 2px;
-  background: var(--ksp-green);
+  background: var(--ef-green);
   box-shadow: 0 0 6px rgba(44, 232, 110, 0.55);
 }
 
@@ -2524,66 +2524,66 @@ dialog[id*="transfer"] > article > header::after,
 
 /* Issue & PR Comment Cards (Zero Double-Borders + Cobalt Dot-Matrix Header!) */
 .comment-container {
-  background-color: var(--ksp-view) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  background-color: var(--ef-view) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-radius: 4px !important;
   box-shadow: 0 2px 6px rgba(2, 5, 12, 0.24);
   overflow: visible;
 }
 
 .comment-container > .comment-header {
-  background-color: var(--ksp-window) !important;
+  background-color: var(--ef-window) !important;
   background-image:
     linear-gradient(90deg, rgba(54, 69, 150, 0.20) 0%, rgba(20, 24, 36, 0.04) 60%),
     radial-gradient(rgba(90, 114, 242, 0.20) 1px, transparent 1px) !important;
   background-size: 100% 100%, 4px 4px !important;
   border: 0 !important;
-  border-bottom: 1px dotted var(--ksp-dots) !important;
+  border-bottom: 1px dotted var(--ef-dots) !important;
   border-radius: 3px 3px 0 0 !important;
   padding-bottom: 8px !important;
 }
 
 .comment-container > .comment-header::before {
-  border-right-color: var(--ksp-border-outer) !important;
+  border-right-color: var(--ef-border-outer) !important;
 }
 
 .comment-container > .comment-header::after {
-  border-right-color: var(--ksp-window) !important;
+  border-right-color: var(--ef-window) !important;
 }
 
 .comment-container > .comment-body {
-  background-color: var(--ksp-view) !important;
+  background-color: var(--ef-view) !important;
   border: 0 !important;
   border-radius: 0 0 3px 3px !important;
   box-shadow: none !important;
 }
 
 .comment-container > .ui.attached.segment.reactions {
-  background-color: var(--ksp-header) !important;
+  background-color: var(--ef-header) !important;
   border: 0 !important;
-  border-top: 1px dotted var(--ksp-dots) !important;
+  border-top: 1px dotted var(--ef-dots) !important;
   border-radius: 0 0 3px 3px !important;
   box-shadow: none !important;
 }
 
-/* Timeline Vertical Connector & Event Nodes — KSP2 Tech-Tree Lines & Squared Markers */
+/* Timeline Vertical Connector & Event Nodes — Telemetry Lines & Squared Markers */
 .ui.timeline::before {
-  background-color: var(--ksp-border-inner) !important;
+  background-color: var(--ef-border-inner) !important;
 }
 
 .ui.timeline .timeline-item .badge {
   border-radius: 2px !important;
-  background-color: var(--ksp-window) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
-  color: var(--ksp-corner-tick) !important;
+  background-color: var(--ef-window) !important;
+  border: 1px solid var(--ef-border-outer) !important;
+  color: var(--ef-corner-tick) !important;
 }
 
-/* PR Merge Box & CI Commit Status Panel — KSP2 LAUNCH Green vs Abort Hazard */
+/* PR Merge Box & CI Commit Status Panel — Ready Green vs Blocked Hazard */
 .timeline-item.comment.merge.box > .content {
-  border: 1px solid var(--ksp-border-outer) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-radius: 4px !important;
   overflow: hidden;
-  background-color: var(--ksp-view) !important;
+  background-color: var(--ef-view) !important;
 }
 
 .timeline-item.comment.merge.box .ui.attached.segment {
@@ -2594,12 +2594,12 @@ dialog[id*="transfer"] > article > header::after,
 
 .timeline-item.comment.merge.box .merge-section {
   background-color: #0b131e !important;
-  border-top: 1px dotted var(--ksp-dots) !important;
+  border-top: 1px dotted var(--ef-dots) !important;
   padding-bottom: 20px !important;
   position: relative;
 }
 
-/* Ready-to-merge SAS Green telemetry top rail */
+/* Ready-to-merge neon-green telemetry top rail */
 .timeline-item.comment.merge.box .merge-section:has(.octicon-check) {
   background-color: #091614 !important;
   box-shadow: inset 0 2px 0 rgba(44, 232, 110, 0.65);
@@ -2623,8 +2623,8 @@ dialog[id*="transfer"] > article > header::after,
   bottom: 5px;
   height: 4px;
   background-image:
-    repeating-linear-gradient(90deg, var(--ksp-checker) 0 2px, transparent 2px 4px),
-    repeating-linear-gradient(90deg, transparent 0 2px, var(--ksp-checker) 2px 4px);
+    repeating-linear-gradient(90deg, var(--ef-checker) 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(90deg, transparent 0 2px, var(--ef-checker) 2px 4px);
   background-size: 100% 2px, 100% 2px;
   background-position: 0 0, 0 2px;
   background-repeat: no-repeat;
@@ -2642,14 +2642,14 @@ dialog[id*="transfer"] > article > header::after,
     repeating-linear-gradient(90deg, transparent 0 2px, rgba(240, 82, 82, 0.48) 2px 4px);
 }
 
-/* KSP2 Green "LAUNCH" Wireframe Merge Button (.ui.buttons.merge-button.primary) */
+/* Neon-Green Wireframe Merge Button (.ui.buttons.merge-button.primary) */
 .merge-section .merge-button.primary > .ui.button,
 .merge-section .merge-button.green > .ui.button,
 .merge-section .merge-button.primary > .ui.dropdown.button,
 .merge-section .merge-button.green > .ui.dropdown.button {
   background-color: rgba(44, 232, 110, 0.16) !important;
-  border: 1px solid var(--ksp-green) !important;
-  color: var(--ksp-green) !important;
+  border: 1px solid var(--ef-green) !important;
+  color: var(--ef-green) !important;
   font-weight: 700;
   letter-spacing: 0.04em;
 }
@@ -2663,59 +2663,59 @@ dialog[id*="transfer"] > article > header::after,
 .merge-section .merge-button.green > .ui.button:hover,
 .merge-section .merge-button.primary > .ui.dropdown.button:hover,
 .merge-section .merge-button.green > .ui.dropdown.button:hover {
-  background-color: var(--ksp-green-bar) !important;
-  border-color: var(--ksp-green) !important;
-  color: var(--ksp-text-on-green) !important;
+  background-color: var(--ef-green-bar) !important;
+  border-color: var(--ef-green) !important;
+  color: var(--ef-text-on-green) !important;
   box-shadow: 0 0 12px rgba(44, 232, 110, 0.45);
 }
 
 .merge-section .merge-button.red > .ui.button,
 .merge-section .merge-button.red > .ui.dropdown.button {
   background-color: rgba(240, 82, 82, 0.16) !important;
-  border: 1px solid var(--ksp-red) !important;
+  border: 1px solid var(--ef-red) !important;
   color: #ff7676 !important;
 }
 
 .merge-section .merge-button.red > .ui.button:hover,
 .merge-section .merge-button.red > .ui.dropdown.button:hover {
-  background-color: var(--ksp-red-overload) !important;
+  background-color: var(--ef-red-overload) !important;
   color: #ffffff !important;
 }
 
 .commit-status-header {
-  background-color: var(--ksp-window) !important;
+  background-color: var(--ef-window) !important;
   border: 0 !important;
-  border-bottom: 1px dotted var(--ksp-dots) !important;
+  border-bottom: 1px dotted var(--ef-dots) !important;
 }
 
 /* Markdown Comment Editor Toolbar & Dropzone */
 .combo-markdown-editor markdown-toolbar {
-  border-bottom: 1px dotted var(--ksp-dots);
+  border-bottom: 1px dotted var(--ef-dots);
   padding-bottom: 6px;
 }
 
 .combo-markdown-editor .dropzone,
 .dropzone {
   background-color: #090e1a !important;
-  border: 1px dashed var(--ksp-border-outer) !important;
+  border: 1px dashed var(--ef-border-outer) !important;
   border-radius: 2px !important;
 }
 
 .combo-markdown-editor .dropzone:hover,
 .dropzone:hover {
-  border-color: var(--ksp-corner-tick) !important;
+  border-color: var(--ef-corner-tick) !important;
   background-color: rgba(24, 36, 66, 0.35) !important;
 }
 
 /* Issue/PR Sidebar & Kanban Project Boards (#project-board) */
 .issue-content-right.ui.segment {
-  background-color: var(--ksp-window) !important;
+  background-color: var(--ef-window) !important;
 }
 
 #issue-pins .issue-card,
 #project-board .issue-card {
-  background-color: var(--ksp-window) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  background-color: var(--ef-window) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-radius: 4px !important;
   box-shadow: 0 2px 6px rgba(2, 5, 12, 0.24);
   position: relative;
@@ -2733,27 +2733,27 @@ dialog[id*="transfer"] > article > header::after,
   width: 3px;
   height: 18px;
   border-radius: 2px;
-  background: var(--ksp-cobalt);
+  background: var(--ef-cobalt);
   opacity: 0.62;
   transition: background-color 130ms ease, box-shadow 130ms ease, opacity 130ms ease;
 }
 
 #issue-pins .issue-card:hover,
 #project-board .issue-card:hover {
-  background-color: var(--ksp-hover) !important;
-  border-color: var(--ksp-corner-tick) !important;
+  background-color: var(--ef-hover) !important;
+  border-color: var(--ef-corner-tick) !important;
 }
 
 #issue-pins .issue-card:hover::after,
 #project-board .issue-card:hover::after {
-  background: var(--ksp-green);
+  background: var(--ef-green);
   box-shadow: 0 0 8px rgba(44, 232, 110, 0.6);
   opacity: 1;
 }
 
 #project-board .project-column {
   background-color: var(--color-project-column-bg) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-radius: 4px !important;
   padding-bottom: 18px !important;
   position: relative;
@@ -2768,8 +2768,8 @@ dialog[id*="transfer"] > article > header::after,
   bottom: 5px;
   height: 4px;
   background-image:
-    repeating-linear-gradient(90deg, var(--ksp-checker) 0 2px, transparent 2px 4px),
-    repeating-linear-gradient(90deg, transparent 0 2px, var(--ksp-checker) 2px 4px);
+    repeating-linear-gradient(90deg, var(--ef-checker) 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(90deg, transparent 0 2px, var(--ef-checker) 2px 4px);
   background-size: 100% 2px, 100% 2px;
   background-position: 0 0, 0 2px;
   background-repeat: no-repeat;
@@ -2777,11 +2777,11 @@ dialog[id*="transfer"] > article > header::after,
 }
 
 #project-board .project-column-header {
-  background-color: var(--ksp-window) !important;
+  background-color: var(--ef-window) !important;
   background-image:
     radial-gradient(rgba(90, 114, 242, 0.22) 1px, transparent 1px),
-    repeating-linear-gradient(90deg, var(--ksp-double-dash) 0 4px, transparent 4px 6px),
-    repeating-linear-gradient(90deg, var(--ksp-double-dash) 0 4px, transparent 4px 6px) !important;
+    repeating-linear-gradient(90deg, var(--ef-double-dash) 0 4px, transparent 4px 6px),
+    repeating-linear-gradient(90deg, var(--ef-double-dash) 0 4px, transparent 4px 6px) !important;
   background-size: 4px 4px, calc(100% - 8px) 1px, calc(100% - 8px) 1px !important;
   background-position: 0 0, 4px calc(100% - 4px), 4px calc(100% - 2px) !important;
   background-repeat: repeat, no-repeat, no-repeat !important;
@@ -2795,19 +2795,19 @@ dialog[id*="transfer"] > article > header::after,
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.05em;
-  color: var(--ksp-text);
+  color: var(--ef-text);
 }
 
 #project-board .project-column-title-label::before {
   content: "// ";
-  color: var(--ksp-cobalt);
+  color: var(--ef-cobalt);
 }
 
 #project-board .project-column-issue-count {
-  background-color: var(--ksp-void) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  background-color: var(--ef-void) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-radius: 2px !important;
-  color: var(--ksp-amber) !important;
+  color: var(--ef-amber) !important;
   font-size: 10.5px !important;
   font-weight: 700;
 }
@@ -2836,10 +2836,10 @@ dialog[id*="transfer"] > article > header::after,
   inset: 0;
   pointer-events: none;
   background:
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)) 4px 100% / 8px 1px no-repeat,
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)) 0 calc(100% - 4px) / 1px 8px no-repeat,
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)) calc(100% - 4px) 100% / 8px 1px no-repeat,
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)) 100% calc(100% - 4px) / 1px 8px no-repeat;
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)) 4px 100% / 8px 1px no-repeat,
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)) 0 calc(100% - 4px) / 1px 8px no-repeat,
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)) calc(100% - 4px) 100% / 8px 1px no-repeat,
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)) 100% calc(100% - 4px) / 1px 8px no-repeat;
 }
 
 .page-content.user.signin .ui.attached.segment:not(.header)::after,
@@ -2851,8 +2851,8 @@ dialog[id*="transfer"] > article > header::after,
   bottom: 5px;
   height: 4px;
   background-image:
-    repeating-linear-gradient(90deg, var(--ksp-checker) 0 2px, transparent 2px 4px),
-    repeating-linear-gradient(90deg, transparent 0 2px, var(--ksp-checker) 2px 4px);
+    repeating-linear-gradient(90deg, var(--ef-checker) 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(90deg, transparent 0 2px, var(--ef-checker) 2px 4px);
   background-size: 100% 2px, 100% 2px;
   background-position: 0 0, 0 2px;
   background-repeat: no-repeat;
@@ -2860,15 +2860,15 @@ dialog[id*="transfer"] > article > header::after,
 
 .page-content.user.signin .ui.attached.segment.header.top,
 .page-content.user.signup .ui.attached.segment.header.top {
-  border-top: 1px solid var(--ksp-border-outer) !important;
+  border-top: 1px solid var(--ef-border-outer) !important;
   border-radius: 4px !important;
-  background-color: var(--ksp-window) !important;
+  background-color: var(--ef-window) !important;
   padding-bottom: 12px !important;
 }
 
-/* Dashboard & Profile Activity Telemetry Heatmap — KSP2 LCD Header + SAS Green Ramp */
+/* Dashboard & Profile Activity Telemetry Heatmap — HUD Header + Neon-Green Ramp */
 #user-heatmap {
-  /* Scoped KSP2 telemetry heatmap color scale (void -> orbital -> cobalt -> emerald -> neon SAS green!) */
+  /* Scoped telemetry heatmap color scale (void -> deep blue -> cobalt -> emerald -> neon green) */
   --color-secondary-alpha-60: #111829;
   --color-primary-light-4: #1b3668;
   --color-primary-light-2: #2e56b8;
@@ -2876,8 +2876,8 @@ dialog[id*="transfer"] > article > header::after,
   --color-primary-dark-2: #12e064;
   --color-primary-dark-4: #6df8a6;
 
-  background-color: var(--ksp-window);
-  border: 1px solid var(--ksp-border-outer);
+  background-color: var(--ef-window);
+  border: 1px solid var(--ef-border-outer);
   border-radius: 4px;
   padding: 36px 8px 22px;
   margin-bottom: 12px;
@@ -2902,16 +2902,16 @@ dialog[id*="transfer"] > article > header::after,
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.06em;
-  color: var(--ksp-text);
-  background-color: var(--ksp-header);
+  color: var(--ef-text);
+  background-color: var(--ef-header);
   background-image:
     radial-gradient(rgba(90, 114, 242, 0.20) 1px, transparent 1px),
-    repeating-linear-gradient(90deg, var(--ksp-double-dash) 0 4px, transparent 4px 6px),
-    repeating-linear-gradient(90deg, var(--ksp-double-dash) 0 4px, transparent 4px 6px),
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)),
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)),
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)),
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick));
+    repeating-linear-gradient(90deg, var(--ef-double-dash) 0 4px, transparent 4px 6px),
+    repeating-linear-gradient(90deg, var(--ef-double-dash) 0 4px, transparent 4px 6px),
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)),
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)),
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)),
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick));
   background-size: 4px 4px, calc(100% - 12px) 1px, calc(100% - 12px) 1px, 8px 1px, 1px 8px, 8px 1px, 1px 8px;
   background-position: 0 0, 6px calc(100% - 4px), 6px calc(100% - 2px), 4px 0, 0 4px, calc(100% - 4px) 0, 100% 4px;
   background-repeat: repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat;
@@ -2926,8 +2926,8 @@ dialog[id*="transfer"] > article > header::after,
   bottom: 5px;
   height: 4px;
   background-image:
-    repeating-linear-gradient(90deg, var(--ksp-checker) 0 2px, transparent 2px 4px),
-    repeating-linear-gradient(90deg, transparent 0 2px, var(--ksp-checker) 2px 4px);
+    repeating-linear-gradient(90deg, var(--ef-checker) 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(90deg, transparent 0 2px, var(--ef-checker) 2px 4px);
   background-size: 100% 2px, 100% 2px;
   background-position: 0 0, 0 2px;
   background-repeat: no-repeat;
@@ -2936,7 +2936,7 @@ dialog[id*="transfer"] > article > header::after,
 
 #user-heatmap .total-contributions {
   bottom: 14px !important;
-  color: var(--ksp-text-muted);
+  color: var(--ef-text-muted);
 }
 
 #user-heatmap rect.vch__day__square {
@@ -2947,8 +2947,8 @@ dialog[id*="transfer"] > article > header::after,
 }
 
 #profile-avatar-card.ui.card {
-  background-color: var(--ksp-window) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  background-color: var(--ef-window) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   position: relative;
   padding-bottom: 10px;
 }
@@ -2961,21 +2961,21 @@ dialog[id*="transfer"] > article > header::after,
   bottom: 4px;
   height: 4px;
   background-image:
-    repeating-linear-gradient(90deg, var(--ksp-checker) 0 2px, transparent 2px 4px),
-    repeating-linear-gradient(90deg, transparent 0 2px, var(--ksp-checker) 2px 4px);
+    repeating-linear-gradient(90deg, var(--ef-checker) 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(90deg, transparent 0 2px, var(--ef-checker) 2px 4px);
   background-size: 100% 2px, 100% 2px;
   background-position: 0 0, 0 2px;
   background-repeat: no-repeat;
 }
 
 #profile-avatar-card .extra.content ul li {
-  border-bottom: 1px dotted var(--ksp-dots) !important;
+  border-bottom: 1px dotted var(--ef-dots) !important;
 }
 
 /* Releases List (#release-list) */
 ul#release-list > li .detail {
-  background-color: var(--ksp-window);
-  border: 1px solid var(--ksp-border-outer);
+  background-color: var(--ef-window);
+  border: 1px solid var(--ef-border-outer);
   border-radius: 4px;
   padding: 14px 16px 18px !important;
   position: relative;
@@ -2990,49 +2990,49 @@ ul#release-list > li .detail::after {
   bottom: 5px;
   height: 4px;
   background-image:
-    repeating-linear-gradient(90deg, var(--ksp-checker) 0 2px, transparent 2px 4px),
-    repeating-linear-gradient(90deg, transparent 0 2px, var(--ksp-checker) 2px 4px);
+    repeating-linear-gradient(90deg, var(--ef-checker) 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(90deg, transparent 0 2px, var(--ef-checker) 2px 4px);
   background-size: 100% 2px, 100% 2px;
   background-position: 0 0, 0 2px;
   background-repeat: no-repeat;
 }
 
 ul#release-list details.download > ul.list > li {
-  background-color: var(--ksp-view) !important;
-  border-color: var(--ksp-border-inner) !important;
+  background-color: var(--ef-view) !important;
+  border-color: var(--ef-border-inner) !important;
 }
 
 /* Notifications Table & General Admin/Settings Tables */
 #notification_table,
 .ui.table:not(.unstackable, #repo-files-table) {
-  background-color: var(--ksp-view) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  background-color: var(--ef-view) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-radius: 4px !important;
 }
 
 .ui.table:not(#repo-files-table) thead th {
-  background-color: var(--ksp-window) !important;
+  background-color: var(--ef-window) !important;
   background-image: radial-gradient(rgba(90, 114, 242, 0.20) 1px, transparent 1px);
   background-size: 4px 4px;
-  color: var(--ksp-text) !important;
+  color: var(--ef-text) !important;
   text-transform: uppercase;
   font-size: 11.5px;
   letter-spacing: 0.05em;
-  border-bottom: 1px dotted var(--ksp-dots) !important;
+  border-bottom: 1px dotted var(--ef-dots) !important;
 }
 
 .ui.table:not(#repo-files-table) tbody tr:hover {
-  background-color: var(--ksp-hover) !important;
+  background-color: var(--ef-hover) !important;
 }
 
 .notifications-item + .notifications-item {
-  border-top: 1px dotted var(--ksp-dots) !important;
+  border-top: 1px dotted var(--ef-dots) !important;
 }
 
 /* Wiki Pages — Matching README Double-Frame & Bottom Pixel Checker Strip */
 .wiki-content-parts .markup {
-  background-color: var(--ksp-view) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  background-color: var(--ef-view) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-radius: 4px !important;
   box-shadow: 0 2px 6px rgba(2, 5, 12, 0.24);
 }
@@ -3049,7 +3049,7 @@ ul#release-list details.download > ul.list > li {
   right: 12px;
   bottom: 16px;
   height: 1px;
-  background: repeating-linear-gradient(90deg, var(--ksp-dots) 0 1px, transparent 1px 4px);
+  background: repeating-linear-gradient(90deg, var(--ef-dots) 0 1px, transparent 1px 4px);
   pointer-events: none;
 }
 
@@ -3061,8 +3061,8 @@ ul#release-list details.download > ul.list > li {
   bottom: 7px;
   height: 4px;
   background-image:
-    repeating-linear-gradient(90deg, var(--ksp-checker) 0 2px, transparent 2px 4px),
-    repeating-linear-gradient(90deg, transparent 0 2px, var(--ksp-checker) 2px 4px);
+    repeating-linear-gradient(90deg, var(--ef-checker) 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(90deg, transparent 0 2px, var(--ef-checker) 2px 4px);
   background-size: 100% 2px, 100% 2px;
   background-position: 0 0, 0 2px;
   background-repeat: no-repeat;
@@ -3072,21 +3072,21 @@ ul#release-list details.download > ul.list > li {
 /* CI Actions Console & Empty Placeholders */
 #repo-action-view .job-group-section,
 .action-view-container .action-view-right {
-  background-color: var(--ksp-void) !important;
-  border: 1px solid var(--ksp-border-outer) !important;
+  background-color: var(--ef-void) !important;
+  border: 1px solid var(--ef-border-outer) !important;
   border-radius: 4px !important;
 }
 
 .empty-placeholder {
-  background-color: var(--ksp-window);
-  border: 1px dashed var(--ksp-border-outer);
+  background-color: var(--ef-window);
+  border: 1px dashed var(--ef-border-outer);
   border-radius: 4px;
   padding: 28px 20px;
 }
 
-/* Forgejo Landing / Homepage (.page-content.home) — KSP2 HUD Feature Cards */
+/* Forgejo Landing / Homepage (.page-content.home) — HUD Feature Cards */
 .page-content.home a {
-  color: var(--ksp-corner-tick) !important;
+  color: var(--ef-corner-tick) !important;
 }
 
 .page-content.home a:hover {
@@ -3096,7 +3096,7 @@ ul#release-list details.download > ul.list > li {
 .page-content.home .hero h1.title {
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--ksp-text);
+  color: var(--ef-text);
 }
 
 .page-content.home .ui.page.grid {
@@ -3106,8 +3106,8 @@ ul#release-list details.download > ul.list > li {
 }
 
 .page-content.home .ui.page.grid > .eight.wide.center.column {
-  background-color: var(--ksp-window);
-  border: 1px solid var(--ksp-border-outer);
+  background-color: var(--ef-window);
+  border: 1px solid var(--ef-border-outer);
   border-radius: 4px;
   padding: 24px 22px 26px !important;
   position: relative;
@@ -3122,10 +3122,10 @@ ul#release-list details.download > ul.list > li {
   inset: 0;
   pointer-events: none;
   background:
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)) 4px 0 / 8px 1px no-repeat,
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)) 0 4px / 1px 8px no-repeat,
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)) calc(100% - 4px) 0 / 8px 1px no-repeat,
-    linear-gradient(var(--ksp-corner-tick), var(--ksp-corner-tick)) 100% 4px / 1px 8px no-repeat;
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)) 4px 0 / 8px 1px no-repeat,
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)) 0 4px / 1px 8px no-repeat,
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)) calc(100% - 4px) 0 / 8px 1px no-repeat,
+    linear-gradient(var(--ef-corner-tick), var(--ef-corner-tick)) 100% 4px / 1px 8px no-repeat;
 }
 
 .page-content.home .ui.page.grid > .eight.wide.center.column::after {
@@ -3136,8 +3136,8 @@ ul#release-list details.download > ul.list > li {
   bottom: 6px;
   height: 4px;
   background-image:
-    repeating-linear-gradient(90deg, var(--ksp-checker) 0 2px, transparent 2px 4px),
-    repeating-linear-gradient(90deg, transparent 0 2px, var(--ksp-checker) 2px 4px);
+    repeating-linear-gradient(90deg, var(--ef-checker) 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(90deg, transparent 0 2px, var(--ef-checker) 2px 4px);
   background-size: 100% 2px, 100% 2px;
   background-position: 0 0, 0 2px;
   background-repeat: no-repeat;
@@ -3147,18 +3147,18 @@ ul#release-list details.download > ul.list > li {
   text-transform: uppercase;
   font-size: 15px !important;
   letter-spacing: 0.06em;
-  color: var(--ksp-text);
+  color: var(--ef-text);
   padding-bottom: 12px;
   background-image:
-    repeating-linear-gradient(90deg, var(--ksp-double-dash) 0 4px, transparent 4px 6px),
-    repeating-linear-gradient(90deg, var(--ksp-double-dash) 0 4px, transparent 4px 6px);
+    repeating-linear-gradient(90deg, var(--ef-double-dash) 0 4px, transparent 4px 6px),
+    repeating-linear-gradient(90deg, var(--ef-double-dash) 0 4px, transparent 4px 6px);
   background-size: 100% 1px, 100% 1px;
   background-position: 0 calc(100% - 4px), 0 calc(100% - 2px);
   background-repeat: no-repeat;
 }
 
 .page-content.home .ui.page.grid > .eight.wide.center.column h1.hero.ui.icon.header svg {
-  color: var(--ksp-cobalt);
+  color: var(--ef-cobalt);
   width: 2em;
   height: 2em;
 }
@@ -3172,26 +3172,26 @@ ul#release-list details.download > ul.list > li {
 
 /* Contrast Fixes for Review Counter & Actions Runner Status Badges */
 #review-box .review-comments-counter {
-  background-color: var(--ksp-cobalt) !important;
-  color: var(--ksp-text) !important;
-  border: 1px solid var(--ksp-corner-tick);
+  background-color: var(--ef-cobalt) !important;
+  color: var(--ef-text) !important;
+  border: 1px solid var(--ef-corner-tick);
 }
 
 .runner-container .task-status-success {
   background-color: rgba(44, 232, 110, 0.16) !important;
-  border: 1px solid var(--ksp-green);
-  color: var(--ksp-green) !important;
+  border: 1px solid var(--ef-green);
+  color: var(--ef-green) !important;
 }
 
 .runner-container .task-status-cancelled,
 .runner-container .task-status-blocked {
   background-color: rgba(200, 214, 90, 0.16) !important;
-  border: 1px solid var(--ksp-yellow);
-  color: var(--ksp-yellow) !important;
+  border: 1px solid var(--ef-yellow);
+  color: var(--ef-yellow) !important;
 }
 
 /* ==========================================================================
- * 12. Syntax Highlighting (.chroma + .CodeMirror) — KSP2-FlightHUD.colorscheme
+ * 12. Syntax Highlighting (.chroma + .CodeMirror) — Electric Feel Palette
  * ========================================================================== */
 .chroma .c, .chroma .c1, .chroma .cm, .chroma .ch, .chroma .cs { color: #6b80a6; font-style: italic; }
 .chroma .cp, .chroma .cpf { color: #5ec4f2; }
@@ -3212,11 +3212,11 @@ ul#release-list details.download > ul.list > li {
 .chroma .gd { color: #f05252; background-color: #240e15; }
 .chroma .gh, .chroma .gu { color: #78b4ff; font-weight: 700; }
 
-/* EasyMDE / CodeMirror KSP2 Palette Alignment */
+/* EasyMDE / CodeMirror Electric Feel Palette Alignment */
 .CodeMirror {
-  background-color: var(--ksp-code) !important;
-  color: var(--ksp-text-body) !important;
-  border-color: var(--ksp-border-inner) !important;
+  background-color: var(--ef-code) !important;
+  color: var(--ef-text-body) !important;
+  border-color: var(--ef-border-inner) !important;
 }
 .cm-s-default .cm-header { color: #78b4ff !important; }
 .cm-s-default .cm-quote { color: #4ee87a !important; }
@@ -3229,7 +3229,7 @@ ul#release-list details.download > ul.list > li {
 /* Folded Diff Header Radius + Activity Bars & Heatmap */
 .diff-file-box[data-folded="true"] .diff-file-header {
   border-radius: 4px !important;
-  border-bottom: 1px solid var(--ksp-border-outer) !important;
+  border-bottom: 1px solid var(--ef-border-outer) !important;
 }
 
 .activity-bar-graph .bar {
@@ -3239,11 +3239,11 @@ ul#release-list details.download > ul.list > li {
 }
 
 /* ==========================================================================
- * 13. KSP2 Cobalt Scrollbar (Chromium + Firefox Action Group Manager Vibe)
+ * 13. Cobalt Wireframe Scrollbar (Chromium + Firefox)
  * ========================================================================== */
 html,
 * {
-  scrollbar-color: var(--ksp-cobalt) var(--ksp-view);
+  scrollbar-color: var(--ef-cobalt) var(--ef-view);
   scrollbar-width: thin;
 }
 
@@ -3253,19 +3253,19 @@ html,
 }
 
 ::-webkit-scrollbar-track {
-  background-color: var(--ksp-view);
-  background-image: repeating-linear-gradient(180deg, var(--ksp-border-inner) 0 2px, transparent 2px 5px);
+  background-color: var(--ef-view);
+  background-image: repeating-linear-gradient(180deg, var(--ef-border-inner) 0 2px, transparent 2px 5px);
   background-position: center;
   background-size: 1px 100%;
   background-repeat: no-repeat;
-  border-left: 1px dotted var(--ksp-border-inner);
+  border-left: 1px dotted var(--ef-border-inner);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--ksp-cobalt);
+  background: var(--ef-cobalt);
   border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--ksp-corner-tick);
+  background: var(--ef-corner-tick);
 }
