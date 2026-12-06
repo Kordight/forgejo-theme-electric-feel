@@ -746,8 +746,30 @@ progress::-moz-progress-bar {
 }
 
 /* ==========================================================================
- * 5. Repo Topics, Action Bar, Clone Panel, Code Search & Dolphin File Tree
+ * 5. Repo Topics, Breadcrumbs, Action Bar, Clone Panel, Code Search & File Tree
  * ========================================================================== */
+.breadcrumb.repo-path {
+  display: inline-flex;
+  align-items: center;
+  background-color: var(--ksp-header);
+  border: 1px solid var(--ksp-border-inner);
+  border-radius: 2px;
+  padding: 3px 9px;
+  font-size: 12.5px;
+  letter-spacing: 0.02em;
+}
+
+.breadcrumb.repo-path .breadcrumb-divider {
+  color: var(--ksp-cobalt);
+  font-weight: 700;
+  margin-inline: 5px;
+}
+
+.breadcrumb.repo-path .active.section {
+  color: var(--ksp-text);
+  font-weight: 700;
+}
+
 .repo-topics .repo-topic.ui.label,
 a.repo-topic.ui.label {
   background-color: #101626 !important;
@@ -904,6 +926,7 @@ h4.file-header.ui.top.attached.header,
   color: var(--ksp-text) !important;
   letter-spacing: 0.04em;
   padding-bottom: 13px !important;
+  box-shadow: inset 0 1px 0 rgba(120, 180, 255, 0.12);
   /* Signature KSP2 SYS-RESOURCES double-dashed = = = = = = divider along bottom */
   background-image:
     repeating-linear-gradient(90deg, var(--ksp-double-dash) 0 4px, transparent 4px 6px),
@@ -1688,11 +1711,11 @@ button.ui.button:hover {
   box-shadow: 0 0 10px rgba(240, 82, 82, 0.44);
 }
 
-/* Crisp Keyboard Focus Rings for Accessibility across Buttons & Dialogs */
+/* Crisp Keyboard Focus Rings — KSP2 R&D Tech-Tree Dashed Selection Frame */
 .button:focus-visible,
 .ui.button:focus-visible,
 dialog button:focus-visible {
-  outline: 2px solid var(--ksp-corner-tick) !important;
+  outline: 2px dashed var(--ksp-corner-tick) !important;
   outline-offset: 2px !important;
 }
 
@@ -1700,6 +1723,48 @@ dialog button:focus-visible {
 .ui.red.button:focus-visible,
 dialog button.red:focus-visible {
   outline-color: #ff7676 !important;
+}
+
+/* KSP2 [ RESEARCH ] / [ CLEAR RESULTS ] Square Bracket Accents on Hero CTAs */
+.merge-section .merge-button.primary > .ui.button:not(.dropdown)::before,
+.merge-section .merge-button.green > .ui.button:not(.dropdown)::before,
+.page-content.user.signin form button.ui.primary.button::before,
+.page-content.user.signup form button.ui.primary.button::before,
+dialog .actions button.red::before,
+dialog .actions button.danger::before {
+  content: "[";
+  margin-inline-end: 8px;
+  opacity: 0.72;
+  font-weight: 700;
+  transition: opacity 130ms ease;
+}
+
+.merge-section .merge-button.primary > .ui.button:not(.dropdown)::after,
+.merge-section .merge-button.green > .ui.button:not(.dropdown)::after,
+.page-content.user.signin form button.ui.primary.button::after,
+.page-content.user.signup form button.ui.primary.button::after,
+dialog .actions button.red::after,
+dialog .actions button.danger::after {
+  content: "]";
+  margin-inline-start: 8px;
+  opacity: 0.72;
+  font-weight: 700;
+  transition: opacity 130ms ease;
+}
+
+.merge-section .merge-button.primary > .ui.button:not(.dropdown):hover::before,
+.merge-section .merge-button.primary > .ui.button:not(.dropdown):hover::after,
+.merge-section .merge-button.green > .ui.button:not(.dropdown):hover::before,
+.merge-section .merge-button.green > .ui.button:not(.dropdown):hover::after,
+.page-content.user.signin form button.ui.primary.button:hover::before,
+.page-content.user.signin form button.ui.primary.button:hover::after,
+.page-content.user.signup form button.ui.primary.button:hover::before,
+.page-content.user.signup form button.ui.primary.button:hover::after,
+dialog .actions button.red:hover::before,
+dialog .actions button.red:hover::after,
+dialog .actions button.danger:hover::before,
+dialog .actions button.danger:hover::after {
+  opacity: 1;
 }
 
 /* Wireframe Status Labels / Badges */
@@ -1954,6 +2019,56 @@ input[type="radio"]:checked {
   background: var(--ksp-text) !important;
   border-radius: 2px !important;
   box-shadow: 0 1px 2px rgba(2, 5, 12, 0.5) !important;
+}
+
+/* KSP2 ΔV TOOL Range Sliders (Void Recessed Track + Dotted Rail + Silver Pill Thumb) */
+input[type="range"] {
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 10px;
+  background-color: var(--ksp-void);
+  background-image: repeating-linear-gradient(90deg, var(--ksp-border-inner) 0 3px, transparent 3px 6px);
+  background-size: calc(100% - 8px) 1px;
+  background-position: center;
+  background-repeat: no-repeat;
+  border: 1px solid var(--ksp-border-inner);
+  border-radius: 2px;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 6px;
+  height: 16px;
+  margin-top: -4px;
+  background: var(--ksp-text);
+  border: 1px solid var(--ksp-corner-tick);
+  border-radius: 2px;
+  box-shadow: 0 0 6px rgba(120, 180, 255, 0.40);
+}
+
+input[type="range"]::-moz-range-track {
+  height: 10px;
+  background-color: var(--ksp-void);
+  background-image: repeating-linear-gradient(90deg, var(--ksp-border-inner) 0 3px, transparent 3px 6px);
+  background-size: calc(100% - 8px) 1px;
+  background-position: center;
+  background-repeat: no-repeat;
+  border: 1px solid var(--ksp-border-inner);
+  border-radius: 2px;
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 6px;
+  height: 16px;
+  background: var(--ksp-text);
+  border: 1px solid var(--ksp-corner-tick);
+  border-radius: 2px;
+  box-shadow: 0 0 6px rgba(120, 180, 255, 0.40);
 }
 
 /* Form Labels, Help Text, Fieldsets & Dotted Dividers */
@@ -2451,7 +2566,11 @@ dialog[id*="transfer"] > article > header::after,
   box-shadow: none !important;
 }
 
-/* Timeline Event Nodes — Squared HUD Telemetry Markers */
+/* Timeline Vertical Connector & Event Nodes — KSP2 Tech-Tree Lines & Squared Markers */
+.ui.timeline::before {
+  background-color: var(--ksp-border-inner) !important;
+}
+
 .ui.timeline .timeline-item .badge {
   border-radius: 2px !important;
   background-color: var(--ksp-window) !important;
